@@ -1,0 +1,7970 @@
+{
+  "core_api_group": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "int(10)",
+        "comment": "ID",
+        "is_pk": true
+      },
+      {
+        "name": "name",
+        "type": "varchar(100)",
+        "comment": "API组的名称",
+        "is_pk": false
+      },
+      {
+        "name": "remark",
+        "type": "varchar(100)",
+        "comment": "API组相关说明",
+        "is_pk": false
+      },
+      {
+        "name": "valid_flag",
+        "type": "tinyint(1)",
+        "comment": "是否有效，1-有效，0-无效",
+        "is_pk": false
+      },
+      {
+        "name": "del_flag",
+        "type": "tinyint(1)",
+        "comment": "是否删除，0-未删除，1-已删除",
+        "is_pk": false
+      },
+      {
+        "name": "update_time",
+        "type": "timestamp",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "create_time",
+        "type": "timestamp",
+        "comment": "创建时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "core_api_group_api": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "int(10)",
+        "comment": "ID",
+        "is_pk": true
+      },
+      {
+        "name": "api_group_id",
+        "type": "int(11)",
+        "comment": "API组ID",
+        "is_pk": false
+      },
+      {
+        "name": "api_id",
+        "type": "int(11)",
+        "comment": "API ID",
+        "is_pk": false
+      },
+      {
+        "name": "valid_flag",
+        "type": "tinyint(1)",
+        "comment": "是否有效，1-有效，0-无效",
+        "is_pk": false
+      },
+      {
+        "name": "del_flag",
+        "type": "tinyint(1)",
+        "comment": "是否删除，0-未删除，1-已删除",
+        "is_pk": false
+      },
+      {
+        "name": "update_time",
+        "type": "timestamp",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "create_time",
+        "type": "timestamp",
+        "comment": "创建时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "core_api_info": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "int(10)",
+        "comment": "ID",
+        "is_pk": true
+      },
+      {
+        "name": "url",
+        "type": "varchar(100)",
+        "comment": "api对应的urlPattern",
+        "is_pk": false
+      },
+      {
+        "name": "method",
+        "type": "varchar(10)",
+        "comment": "请求对应的HTTP METHOD",
+        "is_pk": false
+      },
+      {
+        "name": "remark",
+        "type": "varchar(100)",
+        "comment": "api 相关说明",
+        "is_pk": false
+      },
+      {
+        "name": "valid_flag",
+        "type": "tinyint(1)",
+        "comment": "是否有效，1-有效，0-无效",
+        "is_pk": false
+      },
+      {
+        "name": "del_flag",
+        "type": "tinyint(1)",
+        "comment": "是否删除，0-未删除，1-已删除",
+        "is_pk": false
+      },
+      {
+        "name": "update_time",
+        "type": "timestamp",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "create_time",
+        "type": "timestamp",
+        "comment": "创建时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "core_dict": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "int(10)",
+        "comment": "ID",
+        "is_pk": true
+      },
+      {
+        "name": "dict_type",
+        "type": "varchar(20)",
+        "comment": "字典type",
+        "is_pk": false
+      },
+      {
+        "name": "dict_key",
+        "type": "varchar(20)",
+        "comment": "字典项的key",
+        "is_pk": false
+      },
+      {
+        "name": "dict_value",
+        "type": "varchar(100)",
+        "comment": "字典项的value",
+        "is_pk": false
+      },
+      {
+        "name": "dict_label",
+        "type": "varchar(20)",
+        "comment": "字典项的页面显示值",
+        "is_pk": false
+      },
+      {
+        "name": "dict_desc",
+        "type": "varchar(1024)",
+        "comment": "字典项的说明",
+        "is_pk": false
+      },
+      {
+        "name": "dict_sort",
+        "type": "tinyint(2)",
+        "comment": "字典项排序",
+        "is_pk": false
+      },
+      {
+        "name": "valid_flag",
+        "type": "tinyint(1)",
+        "comment": "是否有效，1-有效，0-无效",
+        "is_pk": false
+      },
+      {
+        "name": "del_flag",
+        "type": "tinyint(1)",
+        "comment": "是否删除，0-未删除，1-已删除",
+        "is_pk": false
+      },
+      {
+        "name": "update_time",
+        "type": "timestamp",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "create_time",
+        "type": "timestamp",
+        "comment": "创建时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "core_user_api_group": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "int(10)",
+        "comment": "ID",
+        "is_pk": true
+      },
+      {
+        "name": "user_id",
+        "type": "int(11)",
+        "comment": "用户ID",
+        "is_pk": false
+      },
+      {
+        "name": "api_group_id",
+        "type": "int(11)",
+        "comment": "API组ID",
+        "is_pk": false
+      },
+      {
+        "name": "valid_flag",
+        "type": "tinyint(1)",
+        "comment": "是否有效，1-有效，0-无效",
+        "is_pk": false
+      },
+      {
+        "name": "del_flag",
+        "type": "tinyint(1)",
+        "comment": "是否删除，0-未删除，1-已删除",
+        "is_pk": false
+      },
+      {
+        "name": "update_time",
+        "type": "timestamp",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "create_time",
+        "type": "timestamp",
+        "comment": "创建时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "data_case_info": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "task_name",
+        "type": "varchar(200)",
+        "comment": "任务名称",
+        "is_pk": false
+      },
+      {
+        "name": "execute_type",
+        "type": "varchar(64)",
+        "comment": "执行方式",
+        "is_pk": false
+      },
+      {
+        "name": "task_desc",
+        "type": "varchar(1000)",
+        "comment": "任务说明",
+        "is_pk": false
+      },
+      {
+        "name": "check_person",
+        "type": "varchar(64)",
+        "comment": "检查人员",
+        "is_pk": false
+      },
+      {
+        "name": "checked_enterprise",
+        "type": "varchar(200)",
+        "comment": "被检查单位",
+        "is_pk": false
+      },
+      {
+        "name": "ckeck_template",
+        "type": "varchar(1000)",
+        "comment": "检查模板",
+        "is_pk": false
+      },
+      {
+        "name": "security_event_count",
+        "type": "bigint(20)",
+        "comment": "安全事件数",
+        "is_pk": false
+      },
+      {
+        "name": "security_hidden_danger_count",
+        "type": "bigint(20)",
+        "comment": "安全隐患数",
+        "is_pk": false
+      },
+      {
+        "name": "check_result",
+        "type": "varchar(255)",
+        "comment": "检查结果",
+        "is_pk": false
+      },
+      {
+        "name": "check_time",
+        "type": "datetime",
+        "comment": "检查时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "修改时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "data_source",
+        "type": "varchar(100)",
+        "comment": "数据来源",
+        "is_pk": false
+      },
+      {
+        "name": "check_date",
+        "type": "varchar(100)",
+        "comment": "检查时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "data_client_info": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "client_name",
+        "type": "varchar(128)",
+        "comment": "客户名称",
+        "is_pk": false
+      },
+      {
+        "name": "email",
+        "type": "varchar(128)",
+        "comment": "邮箱",
+        "is_pk": false
+      },
+      {
+        "name": "organization_info",
+        "type": "varchar(255)",
+        "comment": "组织信息",
+        "is_pk": false
+      },
+      {
+        "name": "mobile_phone_number",
+        "type": "varchar(64)",
+        "comment": "手机号",
+        "is_pk": false
+      },
+      {
+        "name": "activity_area",
+        "type": "varchar(255)",
+        "comment": "活动区域",
+        "is_pk": false
+      },
+      {
+        "name": "customary_means",
+        "type": "varchar(255)",
+        "comment": "惯用手段",
+        "is_pk": false
+      },
+      {
+        "name": "discovery_time",
+        "type": "datetime",
+        "comment": "发现时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "修改时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "create_user_id",
+        "type": "bigint(20)",
+        "comment": "创建用户Id",
+        "is_pk": false
+      },
+      {
+        "name": "create_user_name",
+        "type": "varchar(255)",
+        "comment": "创建时用户姓名",
+        "is_pk": false
+      },
+      {
+        "name": "create_user_company_name",
+        "type": "varchar(255)",
+        "comment": "创建时用户所属单位名称",
+        "is_pk": false
+      }
+    ]
+  },
+  "data_client_info_ext": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "client_id",
+        "type": "bigint(20)",
+        "comment": "客户信息表ID",
+        "is_pk": false
+      },
+      {
+        "name": "member_gender",
+        "type": "varchar(16)",
+        "comment": "性别",
+        "is_pk": false
+      },
+      {
+        "name": "age",
+        "type": "bigint(20)",
+        "comment": "年龄",
+        "is_pk": false
+      },
+      {
+        "name": "id_card",
+        "type": "varchar(64)",
+        "comment": "身份证号",
+        "is_pk": false
+      },
+      {
+        "name": "education",
+        "type": "varchar(64)",
+        "comment": "学历",
+        "is_pk": false
+      },
+      {
+        "name": "alias_name",
+        "type": "varchar(64)",
+        "comment": "外号",
+        "is_pk": false
+      },
+      {
+        "name": "avatar",
+        "type": "varchar(256)",
+        "comment": "头像路径",
+        "is_pk": false
+      },
+      {
+        "name": "wx_number",
+        "type": "varchar(128)",
+        "comment": "微信号",
+        "is_pk": false
+      },
+      {
+        "name": "qq",
+        "type": "varchar(128)",
+        "comment": "qq",
+        "is_pk": false
+      },
+      {
+        "name": "host_info",
+        "type": "varchar(256)",
+        "comment": "主机信息",
+        "is_pk": false
+      },
+      {
+        "name": "zfb_number",
+        "type": "varchar(256)",
+        "comment": "支付宝账号",
+        "is_pk": false
+      },
+      {
+        "name": "wb_number",
+        "type": "varchar(256)",
+        "comment": "微博地址",
+        "is_pk": false
+      },
+      {
+        "name": "back_door_pwd",
+        "type": "varchar(256)",
+        "comment": "后门密码",
+        "is_pk": false
+      },
+      {
+        "name": "host_provider",
+        "type": "varchar(256)",
+        "comment": "主机提供商",
+        "is_pk": false
+      },
+      {
+        "name": "use_trance",
+        "type": "varchar(256)",
+        "comment": "使用痕迹",
+        "is_pk": false
+      },
+      {
+        "name": "facebook_number",
+        "type": "varchar(256)",
+        "comment": "facebook账号",
+        "is_pk": false
+      },
+      {
+        "name": "msn",
+        "type": "varchar(256)",
+        "comment": "msn账号",
+        "is_pk": false
+      },
+      {
+        "name": "use_tool",
+        "type": "varchar(255)",
+        "comment": "使用工具",
+        "is_pk": false
+      },
+      {
+        "name": "use_bug",
+        "type": "varchar(255)",
+        "comment": "利用漏洞",
+        "is_pk": false
+      },
+      {
+        "name": "network_behavior",
+        "type": "varchar(2000)",
+        "comment": "网络行为",
+        "is_pk": false
+      },
+      {
+        "name": "data_from",
+        "type": "varchar(255)",
+        "comment": "数据来源",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "修改时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "data_malicious_ip_info": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "ip",
+        "type": "varchar(64)",
+        "comment": "ip地址",
+        "is_pk": false
+      },
+      {
+        "name": "tag",
+        "type": "varchar(255)",
+        "comment": "标签",
+        "is_pk": false
+      },
+      {
+        "name": "danger_level",
+        "type": "varchar(32)",
+        "comment": "威胁等级",
+        "is_pk": false
+      },
+      {
+        "name": "location",
+        "type": "varchar(255)",
+        "comment": "地理位置",
+        "is_pk": false
+      },
+      {
+        "name": "description",
+        "type": "varchar(255)",
+        "comment": "描述",
+        "is_pk": false
+      },
+      {
+        "name": "data_from",
+        "type": "varchar(255)",
+        "comment": "数据来源",
+        "is_pk": false
+      },
+      {
+        "name": "asset_tag",
+        "type": "varchar(255)",
+        "comment": "资产标签",
+        "is_pk": false
+      },
+      {
+        "name": "discovery_time",
+        "type": "datetime",
+        "comment": "发现时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "修改时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "create_user_id",
+        "type": "bigint(20)",
+        "comment": "创建用户Id",
+        "is_pk": false
+      },
+      {
+        "name": "create_user_name",
+        "type": "varchar(255)",
+        "comment": "创建时用户姓名",
+        "is_pk": false
+      },
+      {
+        "name": "create_user_company_name",
+        "type": "varchar(255)",
+        "comment": "创建时用户所属单位名称",
+        "is_pk": false
+      }
+    ]
+  },
+  "data_malicious_virus_info": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "domain_name",
+        "type": "varchar(255)",
+        "comment": "域名",
+        "is_pk": false
+      },
+      {
+        "name": "ipv4",
+        "type": "varchar(64)",
+        "comment": "IPV4",
+        "is_pk": false
+      },
+      {
+        "name": "subdomain",
+        "type": "varchar(255)",
+        "comment": "子域名",
+        "is_pk": false
+      },
+      {
+        "name": "registrar",
+        "type": "varchar(100)",
+        "comment": "注册商",
+        "is_pk": false
+      },
+      {
+        "name": "contact_petson",
+        "type": "varchar(100)",
+        "comment": "联系人",
+        "is_pk": false
+      },
+      {
+        "name": "contact_email",
+        "type": "varchar(100)",
+        "comment": "联系邮箱",
+        "is_pk": false
+      },
+      {
+        "name": "domain_owner",
+        "type": "varchar(100)",
+        "comment": "域名所有者",
+        "is_pk": false
+      },
+      {
+        "name": "domain_server",
+        "type": "varchar(100)",
+        "comment": "域名服务器",
+        "is_pk": false
+      },
+      {
+        "name": "DNS",
+        "type": "varchar(100)",
+        "comment": "DNS",
+        "is_pk": false
+      },
+      {
+        "name": "danger_level",
+        "type": "varchar(64)",
+        "comment": "威胁等级",
+        "is_pk": false
+      },
+      {
+        "name": "location",
+        "type": "varchar(255)",
+        "comment": "地理位置",
+        "is_pk": false
+      },
+      {
+        "name": "description",
+        "type": "varchar(255)",
+        "comment": "描述",
+        "is_pk": false
+      },
+      {
+        "name": "data_from",
+        "type": "varchar(255)",
+        "comment": "数据来源",
+        "is_pk": false
+      },
+      {
+        "name": "malicious_behavior_classification",
+        "type": "varchar(255)",
+        "comment": "恶意行为分类",
+        "is_pk": false
+      },
+      {
+        "name": "domain_create_time",
+        "type": "datetime",
+        "comment": "域名注册时间",
+        "is_pk": false
+      },
+      {
+        "name": "domain_expire_time",
+        "type": "datetime",
+        "comment": "域名到期时间",
+        "is_pk": false
+      },
+      {
+        "name": "discovery_time",
+        "type": "datetime",
+        "comment": "发现时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "修改时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "create_user_id",
+        "type": "bigint(20)",
+        "comment": "创建用户Id",
+        "is_pk": false
+      },
+      {
+        "name": "create_user_name",
+        "type": "varchar(255)",
+        "comment": "创建时用户姓名",
+        "is_pk": false
+      },
+      {
+        "name": "create_user_company_name",
+        "type": "varchar(255)",
+        "comment": "创建时用户所属单位名称",
+        "is_pk": false
+      }
+    ]
+  },
+  "data_trojan_virus_info": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "name",
+        "type": "varchar(255)",
+        "comment": "名称",
+        "is_pk": false
+      },
+      {
+        "name": "type",
+        "type": "varchar(255)",
+        "comment": "种类",
+        "is_pk": false
+      },
+      {
+        "name": "danger_level",
+        "type": "varchar(255)",
+        "comment": "威胁等级",
+        "is_pk": false
+      },
+      {
+        "name": "propagation_mode",
+        "type": "varchar(255)",
+        "comment": "传播方式",
+        "is_pk": false
+      },
+      {
+        "name": "camouflage",
+        "type": "varchar(255)",
+        "comment": "伪装方式",
+        "is_pk": false
+      },
+      {
+        "name": "data_from",
+        "type": "varchar(255)",
+        "comment": "数据来源",
+        "is_pk": false
+      },
+      {
+        "name": "trojan_virus_suggestion",
+        "type": "varchar(255)",
+        "comment": "木马防范建议",
+        "is_pk": false
+      },
+      {
+        "name": "attach_files",
+        "type": "text",
+        "comment": "病毒样本附件",
+        "is_pk": false
+      },
+      {
+        "name": "discovery_time",
+        "type": "datetime",
+        "comment": "发现时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "修改时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "md5",
+        "type": "varchar(100)",
+        "comment": "md5",
+        "is_pk": false
+      },
+      {
+        "name": "hash",
+        "type": "varchar(100)",
+        "comment": "hash",
+        "is_pk": false
+      },
+      {
+        "name": "fill_person",
+        "type": "varchar(100)",
+        "comment": "数据录入人员",
+        "is_pk": false
+      },
+      {
+        "name": "fill_user_id",
+        "type": "bigint(20)",
+        "comment": "数据录入人员用户id",
+        "is_pk": false
+      }
+    ]
+  },
+  "data_vendor_info": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "int(11)",
+        "comment": "主键Id",
+        "is_pk": true
+      },
+      {
+        "name": "name",
+        "type": "varchar(200)",
+        "comment": "显示名称",
+        "is_pk": false
+      },
+      {
+        "name": "url",
+        "type": "varchar(200)",
+        "comment": "链接",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_asset_info_ip_cq": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "asset_info_id",
+        "type": "bigint(20)",
+        "comment": "资产采集id",
+        "is_pk": false
+      },
+      {
+        "name": "ipv4",
+        "type": "varchar(64)",
+        "comment": "IPV4",
+        "is_pk": false
+      },
+      {
+        "name": "db_asset_info_ip_id",
+        "type": "bigint(20)",
+        "comment": "某省资产采集ip地址Id，理论上索引不该为null，但是为了少建两张表",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_classification_system": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_name",
+        "type": "varchar(255)",
+        "comment": "单位名称",
+        "is_pk": false
+      },
+      {
+        "name": "system_name",
+        "type": "varchar(255)",
+        "comment": "系统名称",
+        "is_pk": false
+      },
+      {
+        "name": "person_name",
+        "type": "varchar(64)",
+        "comment": "单位负责人",
+        "is_pk": false
+      },
+      {
+        "name": "person_office_phone",
+        "type": "varchar(64)",
+        "comment": "联系电话",
+        "is_pk": false
+      },
+      {
+        "name": "self_system_security_protection_level",
+        "type": "varchar(32)",
+        "comment": "自定系统安全级别",
+        "is_pk": false
+      },
+      {
+        "name": "expert_system_security_protection_level",
+        "type": "varchar(32)",
+        "comment": "专家系统安全级别",
+        "is_pk": false
+      },
+      {
+        "name": "classification_report_file_name",
+        "type": "varchar(255)",
+        "comment": "定级报告",
+        "is_pk": false
+      },
+      {
+        "name": "classification_report_file_path",
+        "type": "varchar(255)",
+        "comment": "定级报告地址",
+        "is_pk": false
+      },
+      {
+        "name": "system_formation_file_name",
+        "type": "varchar(255)",
+        "comment": "系统拓扑结构图",
+        "is_pk": false
+      },
+      {
+        "name": "system_formation_file_path",
+        "type": "varchar(255)",
+        "comment": "系统拓扑结构图地址",
+        "is_pk": false
+      },
+      {
+        "name": "other_file_name",
+        "type": "varchar(255)",
+        "comment": "其他文件(多条)",
+        "is_pk": false
+      },
+      {
+        "name": "other_file_path",
+        "type": "varchar(255)",
+        "comment": "其他文件地址",
+        "is_pk": false
+      },
+      {
+        "name": "expert_opinion",
+        "type": "varchar(1024)",
+        "comment": "专家意见",
+        "is_pk": false
+      },
+      {
+        "name": "expert_opinion_file_name",
+        "type": "varchar(255)",
+        "comment": "专家意见表",
+        "is_pk": false
+      },
+      {
+        "name": "expert_opinion_file_path",
+        "type": "varchar(255)",
+        "comment": "专家意见表地址",
+        "is_pk": false
+      },
+      {
+        "name": "classification_status",
+        "type": "int(32)",
+        "comment": "定级状态",
+        "is_pk": false
+      },
+      {
+        "name": "industry_type",
+        "type": "varchar(50)",
+        "comment": "行业类型",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_area",
+        "type": "varchar(150)",
+        "comment": "单位区域",
+        "is_pk": false
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "关联的系统id",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_classification_system_expert": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "db_classification_system_id",
+        "type": "bigint(20)",
+        "comment": "定级表id",
+        "is_pk": false
+      },
+      {
+        "name": "db_rating_expert_id",
+        "type": "bigint(20)",
+        "comment": "专家表id",
+        "is_pk": false
+      },
+      {
+        "name": "is_headman",
+        "type": "tinyint(1)",
+        "comment": "是否组长",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_enterprise_data_survey_cq": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "uuid",
+        "type": "varchar(36)",
+        "comment": "UUID唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_id",
+        "type": "bigint(20)",
+        "comment": "企业单位ID",
+        "is_pk": false
+      },
+      {
+        "name": "data_name",
+        "type": "varchar(128)",
+        "comment": "数据名称",
+        "is_pk": false
+      },
+      {
+        "name": "draft_data_level",
+        "type": "varchar(10)",
+        "comment": "拟定数据级别（1：一般数据、2：重要及以上数据）",
+        "is_pk": false
+      },
+      {
+        "name": "data_category",
+        "type": "varchar(128)",
+        "comment": "数据类别（1：用户数据、2：业务数据、3：经营管理数据、4：系统运维数据）",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_resp_dept",
+        "type": "varchar(64)",
+        "comment": "数据安全责任部门",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_resp_person",
+        "type": "varchar(64)",
+        "comment": "数据安全责任人",
+        "is_pk": false
+      },
+      {
+        "name": "personal_info_related_situation",
+        "type": "varchar(32)",
+        "comment": "个人信息涉及情况（1：涉及敏感个人信息、2：涉及未成年人的个人信息、3：涉及一般个人信息、4：不涉及）",
+        "is_pk": false
+      },
+      {
+        "name": "data_total",
+        "type": "float",
+        "comment": "数据总量",
+        "is_pk": false
+      },
+      {
+        "name": "data_total_volume",
+        "type": "varchar(10)",
+        "comment": "数据总量-量级（1：GB、2：TB）",
+        "is_pk": false
+      },
+      {
+        "name": "data_personal_info_count",
+        "type": "float",
+        "comment": "数据涉及的个人信息条数（万条）",
+        "is_pk": false
+      },
+      {
+        "name": "data_mon_growth_amount",
+        "type": "float",
+        "comment": "数据月增长量",
+        "is_pk": false
+      },
+      {
+        "name": "data_mon_growth_amount_volume",
+        "type": "varchar(10)",
+        "comment": "数据月增长量-量级（1：GB、2：TB）",
+        "is_pk": false
+      },
+      {
+        "name": "data_source",
+        "type": "varchar(32)",
+        "comment": "数据来源（1：系统采集、2：系统产生、3：人工填报、4：交易购买、5：共享交换、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "data_source_other",
+        "type": "varchar(128)",
+        "comment": "数据来源-其他",
+        "is_pk": false
+      },
+      {
+        "name": "data_source_unit",
+        "type": "varchar(2000)",
+        "comment": "单位件数据流转情况-数据来源单位",
+        "is_pk": false
+      },
+      {
+        "name": "data_outflow_unit",
+        "type": "varchar(2000)",
+        "comment": "单位件数据流转情况-数据流出单位",
+        "is_pk": false
+      },
+      {
+        "name": "other_data_processor_interaction",
+        "type": "varchar(32)",
+        "comment": "与其他数据处理者的交互情况（1：对外提供、2：委托处理、3：共同处理、4：无交互）",
+        "is_pk": false
+      },
+      {
+        "name": "other_data_processor_external",
+        "type": "varchar(512)",
+        "comment": "有交互的其他数据处理者名称（对外）",
+        "is_pk": false
+      },
+      {
+        "name": "other_data_processor_delegation",
+        "type": "varchar(512)",
+        "comment": "有交互的其他数据处理者名称（委托）",
+        "is_pk": false
+      },
+      {
+        "name": "other_data_processor_common",
+        "type": "varchar(512)",
+        "comment": "有交互的其他数据处理者名称（共同）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_situation",
+        "type": "varchar(32)",
+        "comment": "数据存储位置-云存储情况（1私有云：、2：公有云、3：混合云、4：政务云、5：非云计算平台）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_name_private",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-云名称（私有云）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_name_public",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-云名称（公有云）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_name_mix",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-云名称（混合云）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_name_govt",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-云名称（政务云）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cr_situation",
+        "type": "varchar(32)",
+        "comment": "数据存储位置-机房存储情况（1：本单位机房、2：外单位机房、3：国内第三方托管机房）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_itself_cr_name",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-机房名称（本单位机房）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_outside_cr_name",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-机房名称（外单位机房）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_third_cr_name",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-机房名称（国内第三方托管机房）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_position",
+        "type": "varchar(32)",
+        "comment": "数据存储位置-境内外（1：境内、2：境外）",
+        "is_pk": false
+      },
+      {
+        "name": "domestic_detail_position",
+        "type": "varchar(128)",
+        "comment": "境内具体位置",
+        "is_pk": false
+      },
+      {
+        "name": "foreign_detail_position",
+        "type": "varchar(128)",
+        "comment": "境外具体位置",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_enterprise_data_survey_cq_copy1": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "uuid",
+        "type": "varchar(36)",
+        "comment": "UUID唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_id",
+        "type": "bigint(20)",
+        "comment": "企业单位ID",
+        "is_pk": false
+      },
+      {
+        "name": "data_name",
+        "type": "varchar(128)",
+        "comment": "数据名称",
+        "is_pk": false
+      },
+      {
+        "name": "draft_data_level",
+        "type": "varchar(10)",
+        "comment": "拟定数据级别（1：一般数据、2：重要及以上数据）",
+        "is_pk": false
+      },
+      {
+        "name": "data_category",
+        "type": "varchar(128)",
+        "comment": "数据类别（1：用户数据、2：业务数据、3：经营管理数据、4：系统运维数据）",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_resp_dept",
+        "type": "varchar(64)",
+        "comment": "数据安全责任部门",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_resp_person",
+        "type": "varchar(32)",
+        "comment": "数据安全责任人",
+        "is_pk": false
+      },
+      {
+        "name": "personal_info_related_situation",
+        "type": "varchar(32)",
+        "comment": "个人信息涉及情况（1：涉及敏感个人信息、2：涉及未成年人的个人信息、3：涉及一般个人信息、4：不涉及）",
+        "is_pk": false
+      },
+      {
+        "name": "data_total",
+        "type": "float",
+        "comment": "数据总量",
+        "is_pk": false
+      },
+      {
+        "name": "data_total_volume",
+        "type": "varchar(10)",
+        "comment": "数据总量-量级（1：GB、2：TB）",
+        "is_pk": false
+      },
+      {
+        "name": "data_personal_info_count",
+        "type": "float",
+        "comment": "数据涉及的个人信息条数（万条）",
+        "is_pk": false
+      },
+      {
+        "name": "data_mon_growth_amount",
+        "type": "float",
+        "comment": "数据月增长量",
+        "is_pk": false
+      },
+      {
+        "name": "data_mon_growth_amount_volume",
+        "type": "varchar(10)",
+        "comment": "数据月增长量-量级（1：GB、2：TB）",
+        "is_pk": false
+      },
+      {
+        "name": "data_source",
+        "type": "varchar(32)",
+        "comment": "数据来源（1：系统采集、2：系统产生、3：人工填报、4：交易购买、5：共享交换、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "data_source_other",
+        "type": "varchar(128)",
+        "comment": "数据来源-其他",
+        "is_pk": false
+      },
+      {
+        "name": "data_source_unit",
+        "type": "varchar(2000)",
+        "comment": "单位件数据流转情况-数据来源单位",
+        "is_pk": false
+      },
+      {
+        "name": "data_outflow_unit",
+        "type": "varchar(2000)",
+        "comment": "单位件数据流转情况-数据流出单位",
+        "is_pk": false
+      },
+      {
+        "name": "other_data_processor_interaction",
+        "type": "varchar(32)",
+        "comment": "与其他数据处理者的交互情况（1：对外提供、2：委托处理、3：共同处理、4：无交互）",
+        "is_pk": false
+      },
+      {
+        "name": "other_data_processor_external",
+        "type": "varchar(512)",
+        "comment": "有交互的其他数据处理者名称（对外）",
+        "is_pk": false
+      },
+      {
+        "name": "other_data_processor_delegation",
+        "type": "varchar(512)",
+        "comment": "有交互的其他数据处理者名称（委托）",
+        "is_pk": false
+      },
+      {
+        "name": "other_data_processor_common",
+        "type": "varchar(512)",
+        "comment": "有交互的其他数据处理者名称（共同）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_situation",
+        "type": "varchar(32)",
+        "comment": "数据存储位置-云存储情况（1私有云：、2：公有云、3：混合云、4：政务云、5：非云计算平台）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_name_private",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-云名称（私有云）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_name_public",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-云名称（公有云）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_name_mix",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-云名称（混合云）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_name_govt",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-云名称（政务云）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cr_situation",
+        "type": "varchar(32)",
+        "comment": "数据存储位置-机房存储情况（1：本单位机房、2：外单位机房、3：国内第三方托管机房）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_itself_cr_name",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-机房名称（本单位机房）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_outside_cr_name",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-机房名称（外单位机房）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_third_cr_name",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-机房名称（国内第三方托管机房）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_position",
+        "type": "varchar(32)",
+        "comment": "数据存储位置-境内外（1：境内、2：境外）",
+        "is_pk": false
+      },
+      {
+        "name": "domestic_detail_position",
+        "type": "varchar(128)",
+        "comment": "境内具体位置",
+        "is_pk": false
+      },
+      {
+        "name": "foreign_detail_position",
+        "type": "varchar(128)",
+        "comment": "境外具体位置",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_enterprise_data_survey_cq_wai": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "uuid",
+        "type": "varchar(36)",
+        "comment": "UUID唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_id",
+        "type": "bigint(20)",
+        "comment": "企业单位ID",
+        "is_pk": false
+      },
+      {
+        "name": "data_name",
+        "type": "varchar(128)",
+        "comment": "数据名称",
+        "is_pk": false
+      },
+      {
+        "name": "draft_data_level",
+        "type": "varchar(10)",
+        "comment": "拟定数据级别（1：一般数据、2：重要及以上数据）",
+        "is_pk": false
+      },
+      {
+        "name": "data_category",
+        "type": "varchar(128)",
+        "comment": "数据类别（1：用户数据、2：业务数据、3：经营管理数据、4：系统运维数据）",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_resp_dept",
+        "type": "varchar(64)",
+        "comment": "数据安全责任部门",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_resp_person",
+        "type": "varchar(64)",
+        "comment": "数据安全责任人",
+        "is_pk": false
+      },
+      {
+        "name": "personal_info_related_situation",
+        "type": "varchar(32)",
+        "comment": "个人信息涉及情况（1：涉及敏感个人信息、2：涉及未成年人的个人信息、3：涉及一般个人信息、4：不涉及）",
+        "is_pk": false
+      },
+      {
+        "name": "data_total",
+        "type": "float",
+        "comment": "数据总量",
+        "is_pk": false
+      },
+      {
+        "name": "data_total_volume",
+        "type": "varchar(10)",
+        "comment": "数据总量-量级（1：GB、2：TB）",
+        "is_pk": false
+      },
+      {
+        "name": "data_personal_info_count",
+        "type": "float",
+        "comment": "数据涉及的个人信息条数（万条）",
+        "is_pk": false
+      },
+      {
+        "name": "data_mon_growth_amount",
+        "type": "float",
+        "comment": "数据月增长量",
+        "is_pk": false
+      },
+      {
+        "name": "data_mon_growth_amount_volume",
+        "type": "varchar(10)",
+        "comment": "数据月增长量-量级（1：GB、2：TB）",
+        "is_pk": false
+      },
+      {
+        "name": "data_source",
+        "type": "varchar(32)",
+        "comment": "数据来源（1：系统采集、2：系统产生、3：人工填报、4：交易购买、5：共享交换、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "data_source_other",
+        "type": "varchar(128)",
+        "comment": "数据来源-其他",
+        "is_pk": false
+      },
+      {
+        "name": "data_source_unit",
+        "type": "varchar(2000)",
+        "comment": "单位件数据流转情况-数据来源单位",
+        "is_pk": false
+      },
+      {
+        "name": "data_outflow_unit",
+        "type": "varchar(2000)",
+        "comment": "单位件数据流转情况-数据流出单位",
+        "is_pk": false
+      },
+      {
+        "name": "other_data_processor_interaction",
+        "type": "varchar(32)",
+        "comment": "与其他数据处理者的交互情况（1：对外提供、2：委托处理、3：共同处理、4：无交互）",
+        "is_pk": false
+      },
+      {
+        "name": "other_data_processor_external",
+        "type": "varchar(512)",
+        "comment": "有交互的其他数据处理者名称（对外）",
+        "is_pk": false
+      },
+      {
+        "name": "other_data_processor_delegation",
+        "type": "varchar(512)",
+        "comment": "有交互的其他数据处理者名称（委托）",
+        "is_pk": false
+      },
+      {
+        "name": "other_data_processor_common",
+        "type": "varchar(512)",
+        "comment": "有交互的其他数据处理者名称（共同）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_situation",
+        "type": "varchar(32)",
+        "comment": "数据存储位置-云存储情况（1私有云：、2：公有云、3：混合云、4：政务云、5：非云计算平台）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_name_private",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-云名称（私有云）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_name_public",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-云名称（公有云）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_name_mix",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-云名称（混合云）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cloud_name_govt",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-云名称（政务云）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_cr_situation",
+        "type": "varchar(32)",
+        "comment": "数据存储位置-机房存储情况（1：本单位机房、2：外单位机房、3：国内第三方托管机房）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_itself_cr_name",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-机房名称（本单位机房）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_outside_cr_name",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-机房名称（外单位机房）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_third_cr_name",
+        "type": "varchar(128)",
+        "comment": "数据存储位置-机房名称（国内第三方托管机房）",
+        "is_pk": false
+      },
+      {
+        "name": "data_store_position",
+        "type": "varchar(32)",
+        "comment": "数据存储位置-境内外（1：境内、2：境外）",
+        "is_pk": false
+      },
+      {
+        "name": "domestic_detail_position",
+        "type": "varchar(128)",
+        "comment": "境内具体位置",
+        "is_pk": false
+      },
+      {
+        "name": "foreign_detail_position",
+        "type": "varchar(128)",
+        "comment": "境外具体位置",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_enterprise_info_ext_chongqing": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_id",
+        "type": "bigint(20)",
+        "comment": "备案单位表ID",
+        "is_pk": false
+      },
+      {
+        "name": "tags",
+        "type": "varchar(255)",
+        "comment": "单位标签（可以多个）",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "company_filing_code",
+        "type": "varchar(255)",
+        "comment": "单位编码",
+        "is_pk": false
+      },
+      {
+        "name": "uuid",
+        "type": "varchar(36)",
+        "comment": "单位UUID唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "parent_social_credit_code",
+        "type": "varchar(50)",
+        "comment": "上级单位社会信用代码",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_name",
+        "type": "varchar(100)",
+        "comment": "数据安全管理部门名称",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_name",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-姓名",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_office_phone",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-办公电话",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_post",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-职务/职称",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_telephone",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-移动电话",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_email",
+        "type": "varchar(255)",
+        "comment": "数据安全管理部门联系人-电子邮件",
+        "is_pk": false
+      },
+      {
+        "name": "affiliation_other",
+        "type": "varchar(64)",
+        "comment": "隶属关系-其他",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_type_other",
+        "type": "varchar(64)",
+        "comment": "单位类型-其他",
+        "is_pk": false
+      },
+      {
+        "name": "industry_type_other",
+        "type": "varchar(64)",
+        "comment": "行业类型-其他",
+        "is_pk": false
+      },
+      {
+        "name": "acceptance_time",
+        "type": "datetime",
+        "comment": "受理日期，单位初次备案时公安机关的受理日期，原则上该日期以后不会更改",
+        "is_pk": false
+      },
+      {
+        "name": "record_time",
+        "type": "datetime",
+        "comment": "备案日期，单位初次备案时备案完成日期，原则上该日期以后不会更改",
+        "is_pk": false
+      },
+      {
+        "name": "record_number",
+        "type": "varchar(32)",
+        "comment": "备案公安机关组织机构代码12位",
+        "is_pk": false
+      },
+      {
+        "name": "province",
+        "type": "varchar(50)",
+        "comment": "单位地址省",
+        "is_pk": false
+      },
+      {
+        "name": "city",
+        "type": "varchar(50)",
+        "comment": "单位地址市",
+        "is_pk": false
+      },
+      {
+        "name": "county",
+        "type": "varchar(50)",
+        "comment": "单位地址区",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_enterprise_info_ext_chongqing_copy1": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_id",
+        "type": "bigint(20)",
+        "comment": "备案单位表ID",
+        "is_pk": false
+      },
+      {
+        "name": "tags",
+        "type": "varchar(255)",
+        "comment": "单位标签（可以多个）",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "company_filing_code",
+        "type": "varchar(255)",
+        "comment": "单位编码",
+        "is_pk": false
+      },
+      {
+        "name": "uuid",
+        "type": "varchar(32)",
+        "comment": "单位UUID唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "parent_social_credit_code",
+        "type": "varchar(50)",
+        "comment": "上级单位社会信用代码",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_name",
+        "type": "varchar(100)",
+        "comment": "数据安全管理部门名称",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_name",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-姓名",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_office_phone",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-办公电话",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_post",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-职务/职称",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_telephone",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-移动电话",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_email",
+        "type": "varchar(255)",
+        "comment": "数据安全管理部门联系人-电子邮件",
+        "is_pk": false
+      },
+      {
+        "name": "affiliation_other",
+        "type": "varchar(64)",
+        "comment": "隶属关系-其他",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_type_other",
+        "type": "varchar(64)",
+        "comment": "单位类型-其他",
+        "is_pk": false
+      },
+      {
+        "name": "industry_type_other",
+        "type": "varchar(64)",
+        "comment": "行业类型-其他",
+        "is_pk": false
+      },
+      {
+        "name": "acceptance_time",
+        "type": "datetime",
+        "comment": "受理日期，单位初次备案时公安机关的受理日期，原则上该日期以后不会更改",
+        "is_pk": false
+      },
+      {
+        "name": "record_time",
+        "type": "datetime",
+        "comment": "备案日期，单位初次备案时备案完成日期，原则上该日期以后不会更改",
+        "is_pk": false
+      },
+      {
+        "name": "record_number",
+        "type": "varchar(32)",
+        "comment": "备案公安机关组织机构代码12位",
+        "is_pk": false
+      },
+      {
+        "name": "province",
+        "type": "varchar(50)",
+        "comment": "单位地址省",
+        "is_pk": false
+      },
+      {
+        "name": "city",
+        "type": "varchar(50)",
+        "comment": "单位地址市",
+        "is_pk": false
+      },
+      {
+        "name": "county",
+        "type": "varchar(50)",
+        "comment": "单位地址区",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_enterprise_info_ext_chongqing_copy20250718": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_id",
+        "type": "bigint(20)",
+        "comment": "备案单位表ID",
+        "is_pk": false
+      },
+      {
+        "name": "tags",
+        "type": "varchar(255)",
+        "comment": "单位标签（可以多个）",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "company_filing_code",
+        "type": "varchar(255)",
+        "comment": "单位编码",
+        "is_pk": false
+      },
+      {
+        "name": "uuid",
+        "type": "varchar(36)",
+        "comment": "单位UUID唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "parent_social_credit_code",
+        "type": "varchar(50)",
+        "comment": "上级单位社会信用代码",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_name",
+        "type": "varchar(100)",
+        "comment": "数据安全管理部门名称",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_name",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-姓名",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_office_phone",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-办公电话",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_post",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-职务/职称",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_telephone",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-移动电话",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_email",
+        "type": "varchar(255)",
+        "comment": "数据安全管理部门联系人-电子邮件",
+        "is_pk": false
+      },
+      {
+        "name": "affiliation_other",
+        "type": "varchar(64)",
+        "comment": "隶属关系-其他",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_type_other",
+        "type": "varchar(64)",
+        "comment": "单位类型-其他",
+        "is_pk": false
+      },
+      {
+        "name": "industry_type_other",
+        "type": "varchar(64)",
+        "comment": "行业类型-其他",
+        "is_pk": false
+      },
+      {
+        "name": "acceptance_time",
+        "type": "datetime",
+        "comment": "受理日期，单位初次备案时公安机关的受理日期，原则上该日期以后不会更改",
+        "is_pk": false
+      },
+      {
+        "name": "record_time",
+        "type": "datetime",
+        "comment": "备案日期，单位初次备案时备案完成日期，原则上该日期以后不会更改",
+        "is_pk": false
+      },
+      {
+        "name": "record_number",
+        "type": "varchar(32)",
+        "comment": "备案公安机关组织机构代码12位",
+        "is_pk": false
+      },
+      {
+        "name": "province",
+        "type": "varchar(50)",
+        "comment": "单位地址省",
+        "is_pk": false
+      },
+      {
+        "name": "city",
+        "type": "varchar(50)",
+        "comment": "单位地址市",
+        "is_pk": false
+      },
+      {
+        "name": "county",
+        "type": "varchar(50)",
+        "comment": "单位地址区",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_enterprise_info_ext_chongqing_temp": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_id",
+        "type": "bigint(20)",
+        "comment": "备案单位表ID",
+        "is_pk": false
+      },
+      {
+        "name": "tags",
+        "type": "varchar(255)",
+        "comment": "单位标签（可以多个）",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "company_filing_code",
+        "type": "varchar(255)",
+        "comment": "单位编码",
+        "is_pk": false
+      },
+      {
+        "name": "uuid",
+        "type": "varchar(36)",
+        "comment": "单位UUID唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "parent_social_credit_code",
+        "type": "varchar(50)",
+        "comment": "上级单位社会信用代码",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_name",
+        "type": "varchar(100)",
+        "comment": "数据安全管理部门名称",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_name",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-姓名",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_office_phone",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-办公电话",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_post",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-职务/职称",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_telephone",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-移动电话",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_email",
+        "type": "varchar(255)",
+        "comment": "数据安全管理部门联系人-电子邮件",
+        "is_pk": false
+      },
+      {
+        "name": "affiliation_other",
+        "type": "varchar(64)",
+        "comment": "隶属关系-其他",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_type_other",
+        "type": "varchar(64)",
+        "comment": "单位类型-其他",
+        "is_pk": false
+      },
+      {
+        "name": "industry_type_other",
+        "type": "varchar(64)",
+        "comment": "行业类型-其他",
+        "is_pk": false
+      },
+      {
+        "name": "acceptance_time",
+        "type": "datetime",
+        "comment": "受理日期，单位初次备案时公安机关的受理日期，原则上该日期以后不会更改",
+        "is_pk": false
+      },
+      {
+        "name": "record_time",
+        "type": "datetime",
+        "comment": "备案日期，单位初次备案时备案完成日期，原则上该日期以后不会更改",
+        "is_pk": false
+      },
+      {
+        "name": "record_number",
+        "type": "varchar(32)",
+        "comment": "备案公安机关组织机构代码12位",
+        "is_pk": false
+      },
+      {
+        "name": "province",
+        "type": "varchar(50)",
+        "comment": "单位地址省",
+        "is_pk": false
+      },
+      {
+        "name": "city",
+        "type": "varchar(50)",
+        "comment": "单位地址市",
+        "is_pk": false
+      },
+      {
+        "name": "county",
+        "type": "varchar(50)",
+        "comment": "单位地址区",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_enterprise_info_ext_chongqing_wai": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_id",
+        "type": "bigint(20)",
+        "comment": "备案单位表ID",
+        "is_pk": false
+      },
+      {
+        "name": "tags",
+        "type": "varchar(255)",
+        "comment": "单位标签（可以多个）",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "company_filing_code",
+        "type": "varchar(255)",
+        "comment": "单位编码",
+        "is_pk": false
+      },
+      {
+        "name": "uuid",
+        "type": "varchar(36)",
+        "comment": "单位UUID唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "parent_social_credit_code",
+        "type": "varchar(50)",
+        "comment": "上级单位社会信用代码",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_name",
+        "type": "varchar(100)",
+        "comment": "数据安全管理部门名称",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_name",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-姓名",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_office_phone",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-办公电话",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_post",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-职务/职称",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_telephone",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-移动电话",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_email",
+        "type": "varchar(255)",
+        "comment": "数据安全管理部门联系人-电子邮件",
+        "is_pk": false
+      },
+      {
+        "name": "affiliation_other",
+        "type": "varchar(64)",
+        "comment": "隶属关系-其他",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_type_other",
+        "type": "varchar(64)",
+        "comment": "单位类型-其他",
+        "is_pk": false
+      },
+      {
+        "name": "industry_type_other",
+        "type": "varchar(64)",
+        "comment": "行业类型-其他",
+        "is_pk": false
+      },
+      {
+        "name": "acceptance_time",
+        "type": "datetime",
+        "comment": "受理日期，单位初次备案时公安机关的受理日期，原则上该日期以后不会更改",
+        "is_pk": false
+      },
+      {
+        "name": "record_time",
+        "type": "datetime",
+        "comment": "备案日期，单位初次备案时备案完成日期，原则上该日期以后不会更改",
+        "is_pk": false
+      },
+      {
+        "name": "record_number",
+        "type": "varchar(32)",
+        "comment": "备案公安机关组织机构代码12位",
+        "is_pk": false
+      },
+      {
+        "name": "province",
+        "type": "varchar(50)",
+        "comment": "单位地址省",
+        "is_pk": false
+      },
+      {
+        "name": "city",
+        "type": "varchar(50)",
+        "comment": "单位地址市",
+        "is_pk": false
+      },
+      {
+        "name": "county",
+        "type": "varchar(50)",
+        "comment": "单位地址区",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_enterprise_info_ext_chongqing_wai_test1": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_id",
+        "type": "bigint(20)",
+        "comment": "备案单位表ID",
+        "is_pk": false
+      },
+      {
+        "name": "tags",
+        "type": "varchar(255)",
+        "comment": "单位标签（可以多个）",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "company_filing_code",
+        "type": "varchar(255)",
+        "comment": "单位编码",
+        "is_pk": false
+      },
+      {
+        "name": "uuid",
+        "type": "varchar(36)",
+        "comment": "单位UUID唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "parent_social_credit_code",
+        "type": "varchar(50)",
+        "comment": "上级单位社会信用代码",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_name",
+        "type": "varchar(100)",
+        "comment": "数据安全管理部门名称",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_name",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-姓名",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_office_phone",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-办公电话",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_post",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-职务/职称",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_telephone",
+        "type": "varchar(64)",
+        "comment": "数据安全管理部门联系人-移动电话",
+        "is_pk": false
+      },
+      {
+        "name": "data_security_dept_person_email",
+        "type": "varchar(255)",
+        "comment": "数据安全管理部门联系人-电子邮件",
+        "is_pk": false
+      },
+      {
+        "name": "affiliation_other",
+        "type": "varchar(64)",
+        "comment": "隶属关系-其他",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_type_other",
+        "type": "varchar(64)",
+        "comment": "单位类型-其他",
+        "is_pk": false
+      },
+      {
+        "name": "industry_type_other",
+        "type": "varchar(64)",
+        "comment": "行业类型-其他",
+        "is_pk": false
+      },
+      {
+        "name": "acceptance_time",
+        "type": "datetime",
+        "comment": "受理日期，单位初次备案时公安机关的受理日期，原则上该日期以后不会更改",
+        "is_pk": false
+      },
+      {
+        "name": "record_time",
+        "type": "datetime",
+        "comment": "备案日期，单位初次备案时备案完成日期，原则上该日期以后不会更改",
+        "is_pk": false
+      },
+      {
+        "name": "record_number",
+        "type": "varchar(32)",
+        "comment": "备案公安机关组织机构代码12位",
+        "is_pk": false
+      },
+      {
+        "name": "province",
+        "type": "varchar(50)",
+        "comment": "单位地址省",
+        "is_pk": false
+      },
+      {
+        "name": "city",
+        "type": "varchar(50)",
+        "comment": "单位地址市",
+        "is_pk": false
+      },
+      {
+        "name": "county",
+        "type": "varchar(50)",
+        "comment": "单位地址区",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_evaluation_agency": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "company_id",
+        "type": "varchar(150)",
+        "comment": "全息档案单位id",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_agency_name",
+        "type": "varchar(200)",
+        "comment": "测评机构名称",
+        "is_pk": false
+      },
+      {
+        "name": "recommended_no",
+        "type": "varchar(200)",
+        "comment": "推荐编号",
+        "is_pk": false
+      },
+      {
+        "name": "recommended_start_date",
+        "type": "date",
+        "comment": "推荐开始日期",
+        "is_pk": false
+      },
+      {
+        "name": "recommended_end_date",
+        "type": "date",
+        "comment": "推荐结束日期",
+        "is_pk": false
+      },
+      {
+        "name": "agency_area_code",
+        "type": "varchar(100)",
+        "comment": "机构区域编码",
+        "is_pk": false
+      },
+      {
+        "name": "agency_area",
+        "type": "varchar(100)",
+        "comment": "机构区域",
+        "is_pk": false
+      },
+      {
+        "name": "address",
+        "type": "varchar(200)",
+        "comment": "地址",
+        "is_pk": false
+      },
+      {
+        "name": "concact_person",
+        "type": "varchar(50)",
+        "comment": "联系人",
+        "is_pk": false
+      },
+      {
+        "name": "concact_telephone",
+        "type": "varchar(50)",
+        "comment": "联系方式",
+        "is_pk": false
+      },
+      {
+        "name": "fax",
+        "type": "varchar(100)",
+        "comment": "传真",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_evaluation_project_base_chongqing": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_agency_id",
+        "type": "bigint(20)",
+        "comment": "评测机构id",
+        "is_pk": false
+      },
+      {
+        "name": "project_name",
+        "type": "varchar(256)",
+        "comment": "评测项目名称",
+        "is_pk": false
+      },
+      {
+        "name": "contract_signing_time",
+        "type": "datetime",
+        "comment": "合同签订时间",
+        "is_pk": false
+      },
+      {
+        "name": "project_header",
+        "type": "varchar(64)",
+        "comment": "项目负责人",
+        "is_pk": false
+      },
+      {
+        "name": "project_header_phone",
+        "type": "varchar(64)",
+        "comment": "项目负责人电话",
+        "is_pk": false
+      },
+      {
+        "name": "contract_amount",
+        "type": "varchar(64)",
+        "comment": "合同金额",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_id",
+        "type": "bigint(20)",
+        "comment": "被评测单位id",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_case",
+        "type": "varchar(256)",
+        "comment": "测评方案",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_start_time",
+        "type": "datetime",
+        "comment": "测评开始时间",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_end_time",
+        "type": "datetime",
+        "comment": "测评结束时间",
+        "is_pk": false
+      },
+      {
+        "name": "first_evaluation_report",
+        "type": "varchar(1000)",
+        "comment": "初步测评报告",
+        "is_pk": false
+      },
+      {
+        "name": "final_evaluation_report",
+        "type": "varchar(500)",
+        "comment": "最终测评报告",
+        "is_pk": false
+      },
+      {
+        "name": "status",
+        "type": "int(10)",
+        "comment": "测评状态；1:登记测评项目 2:制定测评方案 3:现场测评 4:初步报告 5:最终报告 6:待审核 7:审核通过/已归档",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "commit_time",
+        "type": "datetime",
+        "comment": "提交日期",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_evaluation_project_people_chongqing": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_project_id",
+        "type": "bigint(20)",
+        "comment": "评测项目id",
+        "is_pk": false
+      },
+      {
+        "name": "evaluator_id",
+        "type": "bigint(20)",
+        "comment": "测评人员id",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_evaluation_project_system_base_chongqing": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_project_id",
+        "type": "bigint(20)",
+        "comment": "评测项目id",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "conform_items",
+        "type": "int(15)",
+        "comment": "符合测评项",
+        "is_pk": false
+      },
+      {
+        "name": "part_conform_items",
+        "type": "int(15)",
+        "comment": "部分不符合测评项",
+        "is_pk": false
+      },
+      {
+        "name": "not_conform_items",
+        "type": "int(15)",
+        "comment": "不符合测评项",
+        "is_pk": false
+      },
+      {
+        "name": "low_risk_vul",
+        "type": "int(15)",
+        "comment": "低危漏洞",
+        "is_pk": false
+      },
+      {
+        "name": "mid_risk_vul",
+        "type": "int(15)",
+        "comment": "中危漏洞",
+        "is_pk": false
+      },
+      {
+        "name": "high_risk_vul",
+        "type": "int(15)",
+        "comment": "高危漏洞",
+        "is_pk": false
+      },
+      {
+        "name": "high_risk_vul_desc",
+        "type": "varchar(1024)",
+        "comment": "高危漏洞(重大隐患)情况说明",
+        "is_pk": false
+      },
+      {
+        "name": "vul_info",
+        "type": "mediumtext",
+        "comment": "上传漏洞材料",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_code",
+        "type": "varchar(64)",
+        "comment": "测评报告编号",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_score",
+        "type": "varchar(10)",
+        "comment": "测评分数",
+        "is_pk": false
+      },
+      {
+        "name": "is_evaluation_ending",
+        "type": "tinyint(1)",
+        "comment": "测评结果：1优 2良 3中 4差",
+        "is_pk": false
+      },
+      {
+        "name": "editor",
+        "type": "varchar(64)",
+        "comment": "编制人",
+        "is_pk": false
+      },
+      {
+        "name": "edit_time",
+        "type": "datetime",
+        "comment": "编制时间",
+        "is_pk": false
+      },
+      {
+        "name": "origin_system_info",
+        "type": "longtext",
+        "comment": "系统信息",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_generate_no_recoed_v3": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_name",
+        "type": "varchar(255)",
+        "comment": "单位名称",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_sort_no",
+        "type": "int(11)",
+        "comment": "单位排序号",
+        "is_pk": false
+      },
+      {
+        "name": "system_sort_no",
+        "type": "int(11)",
+        "comment": "系统排序号",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "area_id",
+        "type": "bigint(100)",
+        "comment": "区域代码",
+        "is_pk": false
+      },
+      {
+        "name": "industry_type",
+        "type": "int(10)",
+        "comment": "行业类型",
+        "is_pk": false
+      },
+      {
+        "name": "years",
+        "type": "varchar(7)",
+        "comment": "年月",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_generate_no_recoed_v4": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_id",
+        "type": "bigint(20)",
+        "comment": "单位id",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_sort_no",
+        "type": "int(11)",
+        "comment": "单位排序号",
+        "is_pk": false
+      },
+      {
+        "name": "system_sort_no",
+        "type": "int(11)",
+        "comment": "系统排序号",
+        "is_pk": false
+      },
+      {
+        "name": "area_id",
+        "type": "bigint(100)",
+        "comment": "区域代码",
+        "is_pk": false
+      },
+      {
+        "name": "industry_type",
+        "type": "int(10)",
+        "comment": "行业类型",
+        "is_pk": false
+      },
+      {
+        "name": "years",
+        "type": "varchar(7)",
+        "comment": "年月",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "修改时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_generate_no_record": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "area_id",
+        "type": "bigint(20)",
+        "comment": "区域代码",
+        "is_pk": false
+      },
+      {
+        "name": "industry_type",
+        "type": "int(10)",
+        "comment": "行业类型",
+        "is_pk": false
+      },
+      {
+        "name": "years",
+        "type": "varchar(7)",
+        "comment": "年月",
+        "is_pk": false
+      },
+      {
+        "name": "sort_no",
+        "type": "int(11)",
+        "comment": "排序号",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_info_system_rating": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "business_info_level",
+        "type": "tinyint(1)",
+        "comment": "业务信息损害等级",
+        "is_pk": false
+      },
+      {
+        "name": "system_service_level",
+        "type": "tinyint(1)",
+        "comment": "系统服务损害等级",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "business_info_level_detail",
+        "type": "text",
+        "comment": "业务信息损害等级详情",
+        "is_pk": false
+      },
+      {
+        "name": "system_service_level_detail",
+        "type": "text",
+        "comment": "系统服务损害等级详情",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_info_system_rating_copy1": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "business_info_level",
+        "type": "tinyint(1)",
+        "comment": "业务信息损害等级",
+        "is_pk": false
+      },
+      {
+        "name": "system_service_level",
+        "type": "tinyint(1)",
+        "comment": "系统服务损害等级",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "business_info_level_detail",
+        "type": "text",
+        "comment": "业务信息损害等级详情",
+        "is_pk": false
+      },
+      {
+        "name": "system_service_level_detail",
+        "type": "text",
+        "comment": "系统服务损害等级详情",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_info_system_rating_copy20250925": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "business_info_level",
+        "type": "tinyint(1)",
+        "comment": "业务信息损害等级",
+        "is_pk": false
+      },
+      {
+        "name": "system_service_level",
+        "type": "tinyint(1)",
+        "comment": "系统服务损害等级",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "business_info_level_detail",
+        "type": "text",
+        "comment": "业务信息损害等级详情",
+        "is_pk": false
+      },
+      {
+        "name": "system_service_level_detail",
+        "type": "text",
+        "comment": "系统服务损害等级详情",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_key_product_usage": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "product_type",
+        "type": "varchar(20)",
+        "comment": "产品类型",
+        "is_pk": false
+      },
+      {
+        "name": "product_num",
+        "type": "int(11)",
+        "comment": "产品数量",
+        "is_pk": false
+      },
+      {
+        "name": "product_usage_rate",
+        "type": "decimal",
+        "comment": "产品使用率：100.00，0.00，87.68",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_key_product_usage_copy20250828": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "product_type",
+        "type": "varchar(20)",
+        "comment": "产品类型",
+        "is_pk": false
+      },
+      {
+        "name": "product_num",
+        "type": "int(11)",
+        "comment": "产品数量",
+        "is_pk": false
+      },
+      {
+        "name": "product_usage_rate",
+        "type": "decimal",
+        "comment": "产品使用率：100.00，0.00，87.68",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_knowledge_base": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "file_name",
+        "type": "varchar(200)",
+        "comment": "文件名称",
+        "is_pk": false
+      },
+      {
+        "name": "file_path",
+        "type": "varchar(200)",
+        "comment": "文件路径",
+        "is_pk": false
+      },
+      {
+        "name": "file_preview_path",
+        "type": "varchar(255)",
+        "comment": "文件预览路径",
+        "is_pk": false
+      },
+      {
+        "name": "upload_user_id",
+        "type": "bigint(20)",
+        "comment": "上传用户id",
+        "is_pk": false
+      },
+      {
+        "name": "upload_username",
+        "type": "varchar(200)",
+        "comment": "上传用户",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "上传日期",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_main_process_config": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "enabled",
+        "type": "tinyint(1)",
+        "comment": "是否启用配置",
+        "is_pk": false
+      },
+      {
+        "name": "process_type",
+        "type": "tinyint(1)",
+        "comment": "启用的类型",
+        "is_pk": false
+      },
+      {
+        "name": "type",
+        "type": "varchar(255)",
+        "comment": "业务类型",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "modified",
+        "type": "tinyint(1)",
+        "comment": "是否修改",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_new_tech_application_bigdata_cq": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "系统ID",
+        "is_pk": false
+      },
+      {
+        "name": "is_bigdata",
+        "type": "tinyint(1)",
+        "comment": "是否采用大数据技术",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_system_compose",
+        "type": "varchar(64)",
+        "comment": "大数据系统组成（1：大数据平台、2：大数据应用、3：大数据资源）",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_outbound_situation",
+        "type": "varchar(64)",
+        "comment": "大数据出境情况（1：无出境需求、2：有出境需求）",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_scale",
+        "type": "int(5)",
+        "comment": "大数据平台规模（大数据应用数量）",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_infra_location",
+        "type": "varchar(256)",
+        "comment": "大数据平台基础设施地点",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_ops_location",
+        "type": "varchar(256)",
+        "comment": "大数据平台运维地点",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_service_provider",
+        "type": "varchar(128)",
+        "comment": "大数据平台服务商名称",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_security_level",
+        "type": "varchar(10)",
+        "comment": "大数据平台安全等级",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_name",
+        "type": "varchar(128)",
+        "comment": "大数据平台名称",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_filing_code",
+        "type": "varchar(64)",
+        "comment": "大数据平台备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_record_card_file_path",
+        "type": "varchar(255)",
+        "comment": "大数据平台的备案证名（附件）_路径",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_record_card_file_name",
+        "type": "varchar(128)",
+        "comment": "大数据平台的备案证名（附件）_文件名",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_record_card_file_uuid",
+        "type": "varchar(36)",
+        "comment": "大数据平台的备案证附件UUID",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_new_tech_application_bigdata_cq_wai": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "系统ID",
+        "is_pk": false
+      },
+      {
+        "name": "is_bigdata",
+        "type": "tinyint(1)",
+        "comment": "是否采用大数据技术",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_system_compose",
+        "type": "varchar(64)",
+        "comment": "大数据系统组成（1：大数据平台、2：大数据应用、3：大数据资源）",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_outbound_situation",
+        "type": "varchar(64)",
+        "comment": "大数据出境情况（1：无出境需求、2：有出境需求）",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_scale",
+        "type": "int(5)",
+        "comment": "大数据平台规模（大数据应用数量）",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_infra_location",
+        "type": "varchar(256)",
+        "comment": "大数据平台基础设施地点",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_ops_location",
+        "type": "varchar(256)",
+        "comment": "大数据平台运维地点",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_service_provider",
+        "type": "varchar(128)",
+        "comment": "大数据平台服务商名称",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_security_level",
+        "type": "varchar(10)",
+        "comment": "大数据平台安全等级",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_name",
+        "type": "varchar(128)",
+        "comment": "大数据平台名称",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_filing_code",
+        "type": "varchar(64)",
+        "comment": "大数据平台备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_record_card_file_path",
+        "type": "varchar(255)",
+        "comment": "大数据平台的备案证名（附件）_路径",
+        "is_pk": false
+      },
+      {
+        "name": "bigdata_plat_record_card_file_name",
+        "type": "varchar(128)",
+        "comment": "大数据平台的备案证名（附件）_文件名",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_new_tech_application_cloud_cq": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "系统ID",
+        "is_pk": false
+      },
+      {
+        "name": "is_cloud_computing",
+        "type": "tinyint(1)",
+        "comment": "是否采用云计算技术",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_comp_resp_party_type",
+        "type": "varchar(64)",
+        "comment": "责任主体类型（1：云服务商，2：云服务客户）",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_comp_service_model",
+        "type": "varchar(128)",
+        "comment": "云计算服务模式（1：基础设施即服务IaaS，2：平台即服务PaaS，3：软件即服务SaaS，9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_comp_service_model_other",
+        "type": "varchar(128)",
+        "comment": "云计算服务模式-其他",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_comp_deployment_model",
+        "type": "varchar(64)",
+        "comment": "云计算部署模式（1：私有云、2：公有云、3：混合云、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_comp_deployment_model_other",
+        "type": "varchar(128)",
+        "comment": "云计算部署模式-其他",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_service_provider_scale",
+        "type": "int(5)",
+        "comment": "云服务商规模（云服务客户数量）",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_plat_infra_location",
+        "type": "varchar(256)",
+        "comment": "云平台基础设施地点",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_plat_ops_location",
+        "type": "varchar(256)",
+        "comment": "云平台运维地点",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_plat_service_provider",
+        "type": "varchar(128)",
+        "comment": "云服务商名称",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_plat_security_level",
+        "type": "varchar(10)",
+        "comment": "平台安全等级",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_plat_name",
+        "type": "varchar(128)",
+        "comment": "平台名称",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_plat_filing_code",
+        "type": "varchar(64)",
+        "comment": "平台备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_record_card_file_path",
+        "type": "varchar(255)",
+        "comment": "云平台的备案证名称（附件）_路径",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_record_card_file_name",
+        "type": "varchar(128)",
+        "comment": "云平台的备案证名称（附件）_文件名",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_service_cust_ops_location",
+        "type": "varchar(256)",
+        "comment": "云服务客户运维地点",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_record_card_file_uuid",
+        "type": "varchar(36)",
+        "comment": "云平台的备案证附件UUID",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_new_tech_application_cloud_cq_wai": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "系统ID",
+        "is_pk": false
+      },
+      {
+        "name": "is_cloud_computing",
+        "type": "tinyint(1)",
+        "comment": "是否采用云计算技术",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_comp_resp_party_type",
+        "type": "varchar(64)",
+        "comment": "责任主体类型（1：云服务商，2：云服务客户）",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_comp_service_model",
+        "type": "varchar(128)",
+        "comment": "云计算服务模式（1：基础设施即服务IaaS，2：平台即服务PaaS，3：软件即服务SaaS，9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_comp_service_model_other",
+        "type": "varchar(128)",
+        "comment": "云计算服务模式-其他",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_comp_deployment_model",
+        "type": "varchar(64)",
+        "comment": "云计算部署模式（1：私有云、2：公有云、3：混合云、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_comp_deployment_model_other",
+        "type": "varchar(128)",
+        "comment": "云计算部署模式-其他",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_service_provider_scale",
+        "type": "int(5)",
+        "comment": "云服务商规模（云服务客户数量）",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_plat_infra_location",
+        "type": "varchar(256)",
+        "comment": "云平台基础设施地点",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_plat_ops_location",
+        "type": "varchar(256)",
+        "comment": "云平台运维地点",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_plat_service_provider",
+        "type": "varchar(128)",
+        "comment": "云服务商名称",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_plat_security_level",
+        "type": "varchar(10)",
+        "comment": "平台安全等级",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_plat_name",
+        "type": "varchar(128)",
+        "comment": "平台名称",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_plat_filing_code",
+        "type": "varchar(64)",
+        "comment": "平台备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_record_card_file_path",
+        "type": "varchar(255)",
+        "comment": "云平台的备案证名称（附件）_路径",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_record_card_file_name",
+        "type": "varchar(128)",
+        "comment": "云平台的备案证名称（附件）_文件名",
+        "is_pk": false
+      },
+      {
+        "name": "cloud_service_cust_ops_location",
+        "type": "varchar(256)",
+        "comment": "云服务客户运维地点",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_new_tech_application_industrial_cq": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "系统ID",
+        "is_pk": false
+      },
+      {
+        "name": "is_industrial_control",
+        "type": "tinyint(1)",
+        "comment": "是否为工业控制系统",
+        "is_pk": false
+      },
+      {
+        "name": "industrial_system_func_layer",
+        "type": "varchar(64)",
+        "comment": "系统功能层次（1：生产管理层、2：过程监控层、3：现场控制层、4：现场设备层、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "industrial_system_func_layer_other",
+        "type": "varchar(128)",
+        "comment": "系统功能层次-其他",
+        "is_pk": false
+      },
+      {
+        "name": "industrial_system_compose",
+        "type": "varchar(128)",
+        "comment": "工业控制系统组成（1：数据采集与监视控制系统（SCADA）、2：分布式控制系统（DCS）、3：可编程逻辑控制器（PLC）、4：远程终端单元（RTU）、5：主终端单元（MTU）、6：上位机（SC）、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "industrial_system_compose_other",
+        "type": "varchar(128)",
+        "comment": "工业控制系统组成-其他",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_new_tech_application_industrial_cq_wai": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "系统ID",
+        "is_pk": false
+      },
+      {
+        "name": "is_industrial_control",
+        "type": "tinyint(1)",
+        "comment": "是否为工业控制系统",
+        "is_pk": false
+      },
+      {
+        "name": "industrial_system_func_layer",
+        "type": "varchar(64)",
+        "comment": "系统功能层次（1：生产管理层、2：过程监控层、3：现场控制层、4：现场设备层、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "industrial_system_func_layer_other",
+        "type": "varchar(128)",
+        "comment": "系统功能层次-其他",
+        "is_pk": false
+      },
+      {
+        "name": "industrial_system_compose",
+        "type": "varchar(128)",
+        "comment": "工业控制系统组成（1：数据采集与监视控制系统（SCADA）、2：分布式控制系统（DCS）、3：可编程逻辑控制器（PLC）、4：远程终端单元（RTU）、5：主终端单元（MTU）、6：上位机（SC）、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "industrial_system_compose_other",
+        "type": "varchar(128)",
+        "comment": "工业控制系统组成-其他",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_new_tech_application_mobile_cq": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "系统ID",
+        "is_pk": false
+      },
+      {
+        "name": "is_mobile_internet",
+        "type": "tinyint(1)",
+        "comment": "是否采用移动互联网技术",
+        "is_pk": false
+      },
+      {
+        "name": "mobile_software_name",
+        "type": "varchar(512)",
+        "comment": "移动应用软件名称、小程序名称等",
+        "is_pk": false
+      },
+      {
+        "name": "wireless_communication_situation",
+        "type": "varchar(64)",
+        "comment": "无线通信情况（1：公共WIFI、2：专用WIFI、3：移动通信网）",
+        "is_pk": false
+      },
+      {
+        "name": "mobile_terminal_situation",
+        "type": "varchar(64)",
+        "comment": "移动终端情况（1：通用终端、2：专用终端）",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_new_tech_application_mobile_cq_wai": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "系统ID",
+        "is_pk": false
+      },
+      {
+        "name": "is_mobile_internet",
+        "type": "tinyint(1)",
+        "comment": "是否采用移动互联网技术",
+        "is_pk": false
+      },
+      {
+        "name": "mobile_software_name",
+        "type": "varchar(512)",
+        "comment": "移动应用软件名称、小程序名称等",
+        "is_pk": false
+      },
+      {
+        "name": "wireless_communication_situation",
+        "type": "varchar(64)",
+        "comment": "无线通信情况（1：公共WIFI、2：专用WIFI、3：移动通信网）",
+        "is_pk": false
+      },
+      {
+        "name": "mobile_terminal_situation",
+        "type": "varchar(64)",
+        "comment": "移动终端情况（1：通用终端、2：专用终端）",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_new_tech_application_things_cq": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "系统ID",
+        "is_pk": false
+      },
+      {
+        "name": "is_things_internet",
+        "type": "tinyint(1)",
+        "comment": "是否为物联网系统",
+        "is_pk": false
+      },
+      {
+        "name": "system_perception_layer",
+        "type": "varchar(64)",
+        "comment": "系统感知层（1：感知节点、2：感知网关、3：RFID标签、4：RFID读写器、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "system_perception_layer_other",
+        "type": "varchar(128)",
+        "comment": "系统感知层-其他",
+        "is_pk": false
+      },
+      {
+        "name": "system_network_transport_layer",
+        "type": "varchar(64)",
+        "comment": "系统网络传输层（1：互联网、2：专用网、3：移动通信网、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "system_network_transport_layer_other",
+        "type": "varchar(128)",
+        "comment": "系统网络传输层-其他",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_new_tech_application_things_cq_wai": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "系统ID",
+        "is_pk": false
+      },
+      {
+        "name": "is_things_internet",
+        "type": "tinyint(1)",
+        "comment": "是否为物联网系统",
+        "is_pk": false
+      },
+      {
+        "name": "system_perception_layer",
+        "type": "varchar(64)",
+        "comment": "系统感知层（1：感知节点、2：感知网关、3：RFID标签、4：RFID读写器、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "system_perception_layer_other",
+        "type": "varchar(128)",
+        "comment": "系统感知层-其他",
+        "is_pk": false
+      },
+      {
+        "name": "system_network_transport_layer",
+        "type": "varchar(64)",
+        "comment": "系统网络传输层（1：互联网、2：专用网、3：移动通信网、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "system_network_transport_layer_other",
+        "type": "varchar(128)",
+        "comment": "系统网络传输层-其他",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_ol_info_system_rating": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "business_info_level",
+        "type": "tinyint(1)",
+        "comment": "业务信息损害等级",
+        "is_pk": false
+      },
+      {
+        "name": "system_service_level",
+        "type": "tinyint(1)",
+        "comment": "系统服务损害等级",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "business_info_level_detail",
+        "type": "text",
+        "comment": "业务信息损害等级详情",
+        "is_pk": false
+      },
+      {
+        "name": "system_service_level_detail",
+        "type": "text",
+        "comment": "系统服务损害等级详情",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_ol_key_product_usage": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "product_type",
+        "type": "varchar(20)",
+        "comment": "产品类型",
+        "is_pk": false
+      },
+      {
+        "name": "product_num",
+        "type": "int(11)",
+        "comment": "产品数量",
+        "is_pk": false
+      },
+      {
+        "name": "product_usage_rate",
+        "type": "decimal",
+        "comment": "产品使用率：100.00，0.00，87.68",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_ol_system_evaluation_happening": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_years",
+        "type": "varchar(10)",
+        "comment": "测评年份",
+        "is_pk": false
+      },
+      {
+        "name": "is_evaluation",
+        "type": "tinyint(1)",
+        "comment": "测评情况：0未测评，1已测评",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_ol_system_evaluation_result": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键id",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_datetime",
+        "type": "datetime",
+        "comment": "测评时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_remote_evaluation",
+        "type": "tinyint(1)",
+        "comment": "异地测评：0否，1是",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_org_id",
+        "type": "bigint(20)",
+        "comment": "测评机构id",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_org",
+        "type": "varchar(50)",
+        "comment": "测评机构",
+        "is_pk": false
+      },
+      {
+        "name": "evaluator_id",
+        "type": "bigint(20)",
+        "comment": "测评师id",
+        "is_pk": false
+      },
+      {
+        "name": "evaluator",
+        "type": "varchar(10)",
+        "comment": "测评师",
+        "is_pk": false
+      },
+      {
+        "name": "is_evaluation_ending",
+        "type": "tinyint(1)",
+        "comment": "测评结论：1优 2良 3中 4差",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_score",
+        "type": "varchar(10)",
+        "comment": "测评分数",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_main_question",
+        "type": "text",
+        "comment": "测评主要问题",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_report_number",
+        "type": "varchar(255)",
+        "comment": "测评报告编号",
+        "is_pk": false
+      },
+      {
+        "name": "remote_evaluation_name",
+        "type": "varchar(100)",
+        "comment": "异地测评申请名称",
+        "is_pk": false
+      },
+      {
+        "name": "remote_evaluation_number",
+        "type": "varchar(100)",
+        "comment": "异地测评申请编号",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_info_name",
+        "type": "varchar(100)",
+        "comment": "单位名称",
+        "is_pk": false
+      },
+      {
+        "name": "system_info_id",
+        "type": "bigint(20)",
+        "comment": "系统信息表id",
+        "is_pk": false
+      },
+      {
+        "name": "system_info_name",
+        "type": "varchar(100)",
+        "comment": "系统名称",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(50)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "filing_level",
+        "type": "tinyint(1)",
+        "comment": "等保等级：12345",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_report_path",
+        "type": "varchar(100)",
+        "comment": "测评报告路径",
+        "is_pk": false
+      },
+      {
+        "name": "difference_analysis_path",
+        "type": "varchar(100)",
+        "comment": "差异分析报告路径",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_contract_path",
+        "type": "varchar(100)",
+        "comment": "测评合同路径",
+        "is_pk": false
+      },
+      {
+        "name": "leak_inventory_path",
+        "type": "varchar(100)",
+        "comment": "漏洞清单路径",
+        "is_pk": false
+      },
+      {
+        "name": "rectification_plan_path",
+        "type": "varchar(100)",
+        "comment": "整改规划路径",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_data_path",
+        "type": "varchar(100)",
+        "comment": "测评小能手数据路径",
+        "is_pk": false
+      },
+      {
+        "name": "other_path",
+        "type": "varchar(100)",
+        "comment": "其他文件路径",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_report_name",
+        "type": "varchar(128)",
+        "comment": "测评报告文件名",
+        "is_pk": false
+      },
+      {
+        "name": "difference_analysis_name",
+        "type": "varchar(128)",
+        "comment": "差异分析报告文件名",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_contract_name",
+        "type": "varchar(128)",
+        "comment": "测评合同文件名",
+        "is_pk": false
+      },
+      {
+        "name": "leak_inventory_name",
+        "type": "varchar(128)",
+        "comment": "漏洞清单文件名",
+        "is_pk": false
+      },
+      {
+        "name": "rectification_plan_name",
+        "type": "varchar(128)",
+        "comment": "整改规划文件名",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_data_name",
+        "type": "varchar(128)",
+        "comment": "测评小能手数据文件名",
+        "is_pk": false
+      },
+      {
+        "name": "other_name",
+        "type": "varchar(128)",
+        "comment": "其他文件文件名",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "version",
+        "type": "int(11)",
+        "comment": "版本",
+        "is_pk": false
+      },
+      {
+        "name": "approved",
+        "type": "tinyint(1)",
+        "comment": "是否测评通过",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_ol_system_submission_materials": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "file_name",
+        "type": "varchar(100)",
+        "comment": "文件名称",
+        "is_pk": false
+      },
+      {
+        "name": "is_submission_happening",
+        "type": "tinyint(1)",
+        "comment": "提交情况：0无，1有",
+        "is_pk": false
+      },
+      {
+        "name": "submission_file_path",
+        "type": "varchar(2048)",
+        "comment": "提交文件路径",
+        "is_pk": false
+      },
+      {
+        "name": "submission_file_name",
+        "type": "varchar(128)",
+        "comment": "提交文件名称",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_ol_system_usage_service": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "service_type",
+        "type": "varchar(20)",
+        "comment": "服务类型",
+        "is_pk": false
+      },
+      {
+        "name": "is_service_type",
+        "type": "tinyint(1)",
+        "comment": "服务类型状态：0无，1有",
+        "is_pk": false
+      },
+      {
+        "name": "service_trust_type",
+        "type": "tinyint(1)",
+        "comment": "服务责任方类型：1本行业，2国内，3国外",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_online_enterprise_info": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "company_id",
+        "type": "varchar(150)",
+        "comment": "全息档案单位id",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_name",
+        "type": "varchar(255)",
+        "comment": "单位名称",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_id",
+        "type": "bigint(20)",
+        "comment": "单位id",
+        "is_pk": false
+      },
+      {
+        "name": "social_credit_code",
+        "type": "varchar(50)",
+        "comment": "单位社会信用代码",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_area",
+        "type": "varchar(150)",
+        "comment": "单位区域",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_address",
+        "type": "varchar(1024)",
+        "comment": "单位地址",
+        "is_pk": false
+      },
+      {
+        "name": "postal_code",
+        "type": "varchar(10)",
+        "comment": "邮政编码",
+        "is_pk": false
+      },
+      {
+        "name": "administration_area_code",
+        "type": "varchar(10)",
+        "comment": "行政区域代码",
+        "is_pk": false
+      },
+      {
+        "name": "person_name",
+        "type": "varchar(64)",
+        "comment": "单位责任人姓名",
+        "is_pk": false
+      },
+      {
+        "name": "person_post",
+        "type": "varchar(64)",
+        "comment": "单位责任人职务/职称",
+        "is_pk": false
+      },
+      {
+        "name": "person_office_phone",
+        "type": "varchar(64)",
+        "comment": "单位责任人办公电话",
+        "is_pk": false
+      },
+      {
+        "name": "person_email",
+        "type": "varchar(255)",
+        "comment": "单位责任人电子邮箱",
+        "is_pk": false
+      },
+      {
+        "name": "dept_name",
+        "type": "varchar(100)",
+        "comment": "部门名称",
+        "is_pk": false
+      },
+      {
+        "name": "dept_person_name",
+        "type": "varchar(64)",
+        "comment": "部门负责人姓名",
+        "is_pk": false
+      },
+      {
+        "name": "dept_person_office_phone",
+        "type": "varchar(64)",
+        "comment": "部门负责人办公电话",
+        "is_pk": false
+      },
+      {
+        "name": "dept_person_post",
+        "type": "varchar(64)",
+        "comment": "部门负责人职务/职称",
+        "is_pk": false
+      },
+      {
+        "name": "dept_person_telephone",
+        "type": "varchar(64)",
+        "comment": "部门负责人移动电话",
+        "is_pk": false
+      },
+      {
+        "name": "dept_person_email",
+        "type": "varchar(255)",
+        "comment": "部门负责人电子邮箱",
+        "is_pk": false
+      },
+      {
+        "name": "affiliation",
+        "type": "varchar(50)",
+        "comment": "隶属关系",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_type",
+        "type": "varchar(50)",
+        "comment": "单位类型",
+        "is_pk": false
+      },
+      {
+        "name": "industry_type",
+        "type": "varchar(50)",
+        "comment": "行业类型",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "在线备案系统id",
+        "is_pk": false
+      },
+      {
+        "name": "ip_address_segment",
+        "type": "varchar(3000)",
+        "comment": "单位使用的互联网IP地址段",
+        "is_pk": false
+      },
+      {
+        "name": "direct_belong",
+        "type": "varchar(50)",
+        "comment": "单位直属性质，选项省直属，其他",
+        "is_pk": false
+      },
+      {
+        "name": "total_system_num",
+        "type": "int(10)",
+        "comment": "信息系统总数",
+        "is_pk": false
+      },
+      {
+        "name": "second_level_system_num",
+        "type": "int(10)",
+        "comment": "第二级信息系统数",
+        "is_pk": false
+      },
+      {
+        "name": "third_level_system_num",
+        "type": "int(10)",
+        "comment": "第三级信息系统数",
+        "is_pk": false
+      },
+      {
+        "name": "fourth_level_system_num",
+        "type": "int(10)",
+        "comment": "第四级信息系统数",
+        "is_pk": false
+      },
+      {
+        "name": "fifth_level_system_num",
+        "type": "int(10)",
+        "comment": "第五级信息系统数",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_online_evaluation_person_detail": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "evaluator_name",
+        "type": "varchar(50)",
+        "comment": "测评师名称",
+        "is_pk": false
+      },
+      {
+        "name": "evaluator_no",
+        "type": "varchar(50)",
+        "comment": "测评师编号",
+        "is_pk": false
+      },
+      {
+        "name": "evaluator_level",
+        "type": "varchar(10)",
+        "comment": "测评师级别",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime(6)",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime(6)",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_online_filing_system_recording": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "enterprise_name",
+        "type": "varchar(255)",
+        "comment": "单位名称",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_id",
+        "type": "bigint(20)",
+        "comment": "单位id",
+        "is_pk": false
+      },
+      {
+        "name": "system_security_protection_level",
+        "type": "varchar(32)",
+        "comment": "系统安全保护等级",
+        "is_pk": false
+      },
+      {
+        "name": "system_name",
+        "type": "varchar(255)",
+        "comment": "系统名称",
+        "is_pk": false
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "系统id",
+        "is_pk": false
+      },
+      {
+        "name": "enterprise_area",
+        "type": "varchar(150)",
+        "comment": "单位所属区域",
+        "is_pk": false
+      },
+      {
+        "name": "apply_type",
+        "type": "tinyint(1)",
+        "comment": "申请类型",
+        "is_pk": false
+      },
+      {
+        "name": "apply_status",
+        "type": "tinyint(1)",
+        "comment": "申请状态",
+        "is_pk": false
+      },
+      {
+        "name": "submitter",
+        "type": "varchar(255)",
+        "comment": "提交人",
+        "is_pk": false
+      },
+      {
+        "name": "conclusion",
+        "type": "tinyint(4)",
+        "comment": "审批结论 0通过 1不通过",
+        "is_pk": false
+      },
+      {
+        "name": "conclusionDetail",
+        "type": "text",
+        "comment": "审批结论详细",
+        "is_pk": false
+      },
+      {
+        "name": "conclusionFilePath",
+        "type": "varchar(255)",
+        "comment": "审批结论附件",
+        "is_pk": false
+      },
+      {
+        "name": "conclusionFileName",
+        "type": "varchar(255)",
+        "comment": "审批结论附件名称",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_online_remote_evaluation_apply": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_org",
+        "type": "varchar(200)",
+        "comment": "测评机构名称",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_org_number",
+        "type": "varchar(200)",
+        "comment": "测评机构编号",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_org_address",
+        "type": "varchar(200)",
+        "comment": "测评机构地址",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_project_contact_person",
+        "type": "varchar(50)",
+        "comment": "测评项目联系人",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_project_contact_number",
+        "type": "varchar(50)",
+        "comment": "测评项目联系电话",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime(6)",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime(6)",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_register_config": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "enabled",
+        "type": "tinyint(1)",
+        "comment": "是否启用配置",
+        "is_pk": false
+      },
+      {
+        "name": "type",
+        "type": "varchar(255)",
+        "comment": "类型",
+        "is_pk": false
+      },
+      {
+        "name": "enabledSMS",
+        "type": "tinyint(1)",
+        "comment": "是否启用短信配置 1启用，0未启用",
+        "is_pk": false
+      },
+      {
+        "name": "enabled_approve",
+        "type": "tinyint(4)",
+        "comment": "是否启用审批",
+        "is_pk": false
+      },
+      {
+        "name": "id_card",
+        "type": "tinyint(4)",
+        "comment": "身份证开关",
+        "is_pk": false
+      },
+      {
+        "name": "id_card_required",
+        "type": "tinyint(4)",
+        "comment": "身份证开关是否必填",
+        "is_pk": false
+      },
+      {
+        "name": "social_credit_code",
+        "type": "tinyint(4)",
+        "comment": "统一社会信用代码开关",
+        "is_pk": false
+      },
+      {
+        "name": "social_credit_code_required",
+        "type": "tinyint(4)",
+        "comment": "统一社会信用代码是否必填",
+        "is_pk": false
+      },
+      {
+        "name": "email",
+        "type": "tinyint(4)",
+        "comment": "邮箱开关",
+        "is_pk": false
+      },
+      {
+        "name": "email_required",
+        "type": "tinyint(4)",
+        "comment": "邮箱是否必填",
+        "is_pk": false
+      },
+      {
+        "name": "register_type",
+        "type": "tinyint(4)",
+        "comment": "类型开关",
+        "is_pk": false
+      },
+      {
+        "name": "register_type_required",
+        "type": "tinyint(4)",
+        "comment": "类型是否必填",
+        "is_pk": false
+      },
+      {
+        "name": "business_license",
+        "type": "tinyint(4)",
+        "comment": "营业执照开关",
+        "is_pk": false
+      },
+      {
+        "name": "business_license_required",
+        "type": "tinyint(4)",
+        "comment": "营业执照是否必填",
+        "is_pk": false
+      },
+      {
+        "name": "business_license_alias",
+        "type": "varchar(255)",
+        "comment": "营业执照别名",
+        "is_pk": false
+      },
+      {
+        "name": "prove",
+        "type": "tinyint(4)",
+        "comment": "本人与单位证明关系开关",
+        "is_pk": false
+      },
+      {
+        "name": "prove_required",
+        "type": "tinyint(4)",
+        "comment": "本人与单位证明关系是否必填",
+        "is_pk": false
+      },
+      {
+        "name": "prove_alias",
+        "type": "varchar(255)",
+        "comment": "本人与单位证明关系别名",
+        "is_pk": false
+      },
+      {
+        "name": "prove_file_name",
+        "type": "varchar(511)",
+        "comment": "本人与单位证明关系模板名称",
+        "is_pk": false
+      },
+      {
+        "name": "prove_file",
+        "type": "varchar(511)",
+        "comment": "本人与单位证明关系模板地址",
+        "is_pk": false
+      },
+      {
+        "name": "id_card_pic",
+        "type": "tinyint(4)",
+        "comment": "手持身份证开关",
+        "is_pk": false
+      },
+      {
+        "name": "id_card_pic_required",
+        "type": "tinyint(4)",
+        "comment": "手持身份证是否必填",
+        "is_pk": false
+      },
+      {
+        "name": "id_card_pic_alias",
+        "type": "varchar(255)",
+        "comment": "手持身份证照别名",
+        "is_pk": false
+      },
+      {
+        "name": "query_time_period",
+        "type": "tinyint(4)",
+        "comment": "查询时间有效期(0-自定义，1-24小时，2-48小时，3-72小时，4-长期有效)",
+        "is_pk": false
+      },
+      {
+        "name": "period_start_time",
+        "type": "datetime",
+        "comment": "自定义查询时间有效期开始时间",
+        "is_pk": false
+      },
+      {
+        "name": "period_end_time",
+        "type": "datetime",
+        "comment": "自定义查询时间有效期结束时间",
+        "is_pk": false
+      },
+      {
+        "name": "query_time_period_key",
+        "type": "varchar(32)",
+        "comment": "查询时间有效期(CUSTOM 自定义时间 长度单位为天, PERMANENT - 永久有效 )",
+        "is_pk": false
+      },
+      {
+        "name": "query_time_period_config",
+        "type": "varchar(255)",
+        "comment": "自定义查询时间配置 json/string格式，不同配置自行解析",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_search_record_info": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "user_id",
+        "type": "bigint(20)",
+        "comment": "用户ID",
+        "is_pk": false
+      },
+      {
+        "name": "search_name",
+        "type": "varchar(255)",
+        "comment": "搜索名称",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modify",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_system_evaluation_happening": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_years",
+        "type": "varchar(10)",
+        "comment": "测评年份",
+        "is_pk": false
+      },
+      {
+        "name": "is_evaluation",
+        "type": "tinyint(1)",
+        "comment": "测评情况：0未测评，1已测评",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_system_evaluation_happening_copy1": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "evaluation_years",
+        "type": "varchar(10)",
+        "comment": "测评年份",
+        "is_pk": false
+      },
+      {
+        "name": "is_evaluation",
+        "type": "tinyint(1)",
+        "comment": "测评情况：0未测评，1已测评",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_system_info_ext_chongqing": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "tags",
+        "type": "varchar(255)",
+        "comment": "系统标签（可以多个）",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_system_info_ext_cq": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "系统ID",
+        "is_pk": false
+      },
+      {
+        "name": "uuid",
+        "type": "varchar(36)",
+        "comment": "系统UUID唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "system_type_tech",
+        "type": "varchar(128)",
+        "comment": "信息系统类型定级对象采用的技术（1：云计算技术、2：移动互联技术、3：物联网技术、4：工业控制技术、5：大数据技术、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "system_type_tech_other",
+        "type": "varchar(256)",
+        "comment": "信息系统类型定级对象采用的技术-其他",
+        "is_pk": false
+      },
+      {
+        "name": "internet_ipv6_address",
+        "type": "varchar(2000)",
+        "comment": "IPv6（网络性质为互联网时填写-与IPv4二选一）",
+        "is_pk": false
+      },
+      {
+        "name": "internet_domain_address",
+        "type": "varchar(2000)",
+        "comment": "域名（网络性质为互联网时填写-必填）",
+        "is_pk": false
+      },
+      {
+        "name": "internet_protocol_port",
+        "type": "varchar(2000)",
+        "comment": "主要协议/端口（网络性质为互联网时填写-必填）",
+        "is_pk": false
+      },
+      {
+        "name": "fill_form_person",
+        "type": "varchar(64)",
+        "comment": "填表人",
+        "is_pk": false
+      },
+      {
+        "name": "fill_form_time",
+        "type": "datetime",
+        "comment": "填表日期",
+        "is_pk": false
+      },
+      {
+        "name": "record_approve_police",
+        "type": "varchar(64)",
+        "comment": "备案审核民警",
+        "is_pk": false
+      },
+      {
+        "name": "record_approve_time",
+        "type": "datetime",
+        "comment": "审核日期",
+        "is_pk": false
+      },
+      {
+        "name": "net_emergency_major_person_name",
+        "type": "varchar(64)",
+        "comment": "网络应急联系人（主岗）姓名",
+        "is_pk": false
+      },
+      {
+        "name": "net_emergency_major_person_phone",
+        "type": "varchar(32)",
+        "comment": "网络应急联系人（主岗）联系电话",
+        "is_pk": false
+      },
+      {
+        "name": "net_emergency_reserve_person_info",
+        "type": "varchar(256)",
+        "comment": "网络应急联系人（备岗）姓名及联系电话",
+        "is_pk": false
+      },
+      {
+        "name": "acceptance_time",
+        "type": "datetime",
+        "comment": "受理日期",
+        "is_pk": false
+      },
+      {
+        "name": "record_time",
+        "type": "datetime",
+        "comment": "备案日期",
+        "is_pk": false
+      },
+      {
+        "name": "grade_report_file_uuid",
+        "type": "varchar(36)",
+        "comment": "定级报告附件UUID",
+        "is_pk": false
+      },
+      {
+        "name": "expert_review_file_uuid",
+        "type": "varchar(36)",
+        "comment": "专家评审情况附件UUID",
+        "is_pk": false
+      },
+      {
+        "name": "competent_authority_approval_file_uuid",
+        "type": "varchar(36)",
+        "comment": "主管部门审批情况附件UUID",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "certification_upload_file_uuid",
+        "type": "varchar(36)",
+        "comment": "备案证附件UUID",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_system_info_ext_cq_wai": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "system_id",
+        "type": "bigint(20)",
+        "comment": "系统ID",
+        "is_pk": false
+      },
+      {
+        "name": "uuid",
+        "type": "varchar(36)",
+        "comment": "系统UUID唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "system_type_tech",
+        "type": "varchar(128)",
+        "comment": "信息系统类型定级对象采用的技术（1：云计算技术、2：移动互联技术、3：物联网技术、4：工业控制技术、5：大数据技术、9：其他）",
+        "is_pk": false
+      },
+      {
+        "name": "system_type_tech_other",
+        "type": "varchar(256)",
+        "comment": "信息系统类型定级对象采用的技术-其他",
+        "is_pk": false
+      },
+      {
+        "name": "internet_ipv6_address",
+        "type": "varchar(2000)",
+        "comment": "IPv6（网络性质为互联网时填写-与IPv4二选一）",
+        "is_pk": false
+      },
+      {
+        "name": "internet_domain_address",
+        "type": "varchar(2000)",
+        "comment": "域名（网络性质为互联网时填写-必填）",
+        "is_pk": false
+      },
+      {
+        "name": "internet_protocol_port",
+        "type": "varchar(2000)",
+        "comment": "主要协议/端口（网络性质为互联网时填写-必填）",
+        "is_pk": false
+      },
+      {
+        "name": "fill_form_person",
+        "type": "varchar(64)",
+        "comment": "填表人",
+        "is_pk": false
+      },
+      {
+        "name": "fill_form_time",
+        "type": "datetime",
+        "comment": "填表日期",
+        "is_pk": false
+      },
+      {
+        "name": "record_approve_police",
+        "type": "varchar(64)",
+        "comment": "备案审核民警",
+        "is_pk": false
+      },
+      {
+        "name": "record_approve_time",
+        "type": "datetime",
+        "comment": "审核日期",
+        "is_pk": false
+      },
+      {
+        "name": "net_emergency_major_person_name",
+        "type": "varchar(64)",
+        "comment": "网络应急联系人（主岗）姓名",
+        "is_pk": false
+      },
+      {
+        "name": "net_emergency_major_person_phone",
+        "type": "varchar(32)",
+        "comment": "网络应急联系人（主岗）联系电话",
+        "is_pk": false
+      },
+      {
+        "name": "net_emergency_reserve_person_info",
+        "type": "varchar(256)",
+        "comment": "网络应急联系人（备岗）姓名及联系电话",
+        "is_pk": false
+      },
+      {
+        "name": "acceptance_time",
+        "type": "datetime",
+        "comment": "受理日期",
+        "is_pk": false
+      },
+      {
+        "name": "record_time",
+        "type": "datetime",
+        "comment": "备案日期",
+        "is_pk": false
+      },
+      {
+        "name": "grade_report_file_uuid",
+        "type": "varchar(36)",
+        "comment": "定级报告附件UUID",
+        "is_pk": false
+      },
+      {
+        "name": "expert_review_file_uuid",
+        "type": "varchar(36)",
+        "comment": "专家评审情况附件UUID",
+        "is_pk": false
+      },
+      {
+        "name": "competent_authority_approval_file_uuid",
+        "type": "varchar(36)",
+        "comment": "主管部门审批情况附件UUID",
+        "is_pk": false
+      },
+      {
+        "name": "is_deleted",
+        "type": "tinyint(1)",
+        "comment": "是否已删除 0 否 1 是",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "certification_upload_file_uuid",
+        "type": "varbinary(36)",
+        "comment": "备案证附件UUID",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_system_submission_materials": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "file_name",
+        "type": "varchar(100)",
+        "comment": "文件名称",
+        "is_pk": false
+      },
+      {
+        "name": "is_submission_happening",
+        "type": "tinyint(1)",
+        "comment": "提交情况：0无，1有",
+        "is_pk": false
+      },
+      {
+        "name": "submission_file_path",
+        "type": "varchar(2048)",
+        "comment": "提交文件路径",
+        "is_pk": false
+      },
+      {
+        "name": "submission_file_name",
+        "type": "varchar(512)",
+        "comment": "提交文件名称",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_system_submission_materials_copy20250915": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "file_name",
+        "type": "varchar(100)",
+        "comment": "文件名称",
+        "is_pk": false
+      },
+      {
+        "name": "is_submission_happening",
+        "type": "tinyint(1)",
+        "comment": "提交情况：0无，1有",
+        "is_pk": false
+      },
+      {
+        "name": "submission_file_path",
+        "type": "varchar(2048)",
+        "comment": "提交文件路径",
+        "is_pk": false
+      },
+      {
+        "name": "submission_file_name",
+        "type": "varchar(512)",
+        "comment": "提交文件名称",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_system_submission_materials_copy20250916": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "file_name",
+        "type": "varchar(100)",
+        "comment": "文件名称",
+        "is_pk": false
+      },
+      {
+        "name": "is_submission_happening",
+        "type": "tinyint(1)",
+        "comment": "提交情况：0无，1有",
+        "is_pk": false
+      },
+      {
+        "name": "submission_file_path",
+        "type": "varchar(2048)",
+        "comment": "提交文件路径",
+        "is_pk": false
+      },
+      {
+        "name": "submission_file_name",
+        "type": "varchar(512)",
+        "comment": "提交文件名称",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_system_submission_materials_copy20250918": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "file_name",
+        "type": "varchar(100)",
+        "comment": "文件名称",
+        "is_pk": false
+      },
+      {
+        "name": "is_submission_happening",
+        "type": "tinyint(1)",
+        "comment": "提交情况：0无，1有",
+        "is_pk": false
+      },
+      {
+        "name": "submission_file_path",
+        "type": "varchar(2048)",
+        "comment": "提交文件路径",
+        "is_pk": false
+      },
+      {
+        "name": "submission_file_name",
+        "type": "varchar(512)",
+        "comment": "提交文件名称",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_system_submission_materials_copy20250925": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "file_name",
+        "type": "varchar(100)",
+        "comment": "文件名称",
+        "is_pk": false
+      },
+      {
+        "name": "is_submission_happening",
+        "type": "tinyint(1)",
+        "comment": "提交情况：0无，1有",
+        "is_pk": false
+      },
+      {
+        "name": "submission_file_path",
+        "type": "varchar(2048)",
+        "comment": "提交文件路径",
+        "is_pk": false
+      },
+      {
+        "name": "submission_file_name",
+        "type": "varchar(512)",
+        "comment": "提交文件名称",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_system_submission_materials_ext_cq": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": true
+      },
+      {
+        "name": "material_id",
+        "type": "bigint(20)",
+        "comment": "等保附件ID",
+        "is_pk": false
+      },
+      {
+        "name": "uuid",
+        "type": "varchar(36)",
+        "comment": "附件UUID唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "comment": "记录创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "updated_at",
+        "type": "datetime",
+        "comment": "记录更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_system_usage_service": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "service_type",
+        "type": "varchar(20)",
+        "comment": "服务类型",
+        "is_pk": false
+      },
+      {
+        "name": "is_service_type",
+        "type": "tinyint(1)",
+        "comment": "服务类型状态：0无，1有",
+        "is_pk": false
+      },
+      {
+        "name": "service_trust_type",
+        "type": "tinyint(1)",
+        "comment": "服务责任方类型：1本行业，2国内，3国外",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "db_system_usage_service_copy20250828": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "filing_code",
+        "type": "varchar(64)",
+        "comment": "等保备案编号",
+        "is_pk": false
+      },
+      {
+        "name": "service_type",
+        "type": "varchar(20)",
+        "comment": "服务类型",
+        "is_pk": false
+      },
+      {
+        "name": "is_service_type",
+        "type": "tinyint(1)",
+        "comment": "服务类型状态：0无，1有",
+        "is_pk": false
+      },
+      {
+        "name": "service_trust_type",
+        "type": "tinyint(1)",
+        "comment": "服务责任方类型：1本行业，2国内，3国外",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "跨网同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "patrol_comp_meta": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "int(10)",
+        "comment": "唯一ID",
+        "is_pk": true
+      },
+      {
+        "name": "type",
+        "type": "varchar(30)",
+        "comment": "类型:logstash/escluster/esindex/hadoop/flink/webapp/日志采集引擎/安全引擎/DPI/SOC/host",
+        "is_pk": false
+      },
+      {
+        "name": "label",
+        "type": "varchar(30)",
+        "comment": "显示值",
+        "is_pk": false
+      },
+      {
+        "name": "disp_name",
+        "type": "varchar(30)",
+        "comment": "显示名称",
+        "is_pk": false
+      },
+      {
+        "name": "kafka_topic",
+        "type": "varchar(100)",
+        "comment": "kafka的topic",
+        "is_pk": false
+      },
+      {
+        "name": "es_index",
+        "type": "varchar(100)",
+        "comment": "es的index",
+        "is_pk": false
+      },
+      {
+        "name": "required_node_count",
+        "type": "int(4)",
+        "comment": "需要的node节点数",
+        "is_pk": false
+      },
+      {
+        "name": "valid_flag",
+        "type": "tinyint(1)",
+        "comment": "是否有效，1-有效，0-无效",
+        "is_pk": false
+      },
+      {
+        "name": "update_time",
+        "type": "timestamp",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "create_time",
+        "type": "timestamp",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "del_flag",
+        "type": "tinyint(1)",
+        "comment": "是否删除，0-未删除，1-已删除",
+        "is_pk": false
+      }
+    ]
+  },
+  "patrol_report_log": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "int(10)",
+        "comment": "唯一ID",
+        "is_pk": true
+      },
+      {
+        "name": "record_time",
+        "type": "timestamp",
+        "comment": "巡检时间",
+        "is_pk": false
+      },
+      {
+        "name": "state",
+        "type": "tinyint(1)",
+        "comment": "报告状态，0-采集中，1-成功完成，-1失败",
+        "is_pk": false
+      },
+      {
+        "name": "report",
+        "type": "text",
+        "comment": "巡检报告",
+        "is_pk": false
+      },
+      {
+        "name": "valid_flag",
+        "type": "tinyint(1)",
+        "comment": "是否有效，1-有效，0-无效",
+        "is_pk": false
+      },
+      {
+        "name": "update_time",
+        "type": "timestamp",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "create_time",
+        "type": "timestamp",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "del_flag",
+        "type": "tinyint(1)",
+        "comment": "是否删除，0-未删除，1-已删除",
+        "is_pk": false
+      },
+      {
+        "name": "manual_flag",
+        "type": "tinyint(1)",
+        "comment": "是否手动，true为手动",
+        "is_pk": false
+      },
+      {
+        "name": "type",
+        "type": "int(2)",
+        "comment": "类型，0-巡检，1-告警",
+        "is_pk": false
+      }
+    ]
+  },
+  "patrol_report_meta": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "int(10)",
+        "comment": "唯一ID",
+        "is_pk": true
+      },
+      {
+        "name": "type",
+        "type": "varchar(30)",
+        "comment": "目录:1-数据存储检测，2-探针检测，3-大数据服务检测，4-ElasticSearch集群状态，5-Flink检测，6-webapp检测，7-宿主机检测",
+        "is_pk": false
+      },
+      {
+        "name": "label_tpl",
+        "type": "text",
+        "comment": "检查内容的template",
+        "is_pk": false
+      },
+      {
+        "name": "result_tpl",
+        "type": "text",
+        "comment": "检查结果的template",
+        "is_pk": false
+      },
+      {
+        "name": "disposal_tpl",
+        "type": "text",
+        "comment": "处置建议的template",
+        "is_pk": false
+      },
+      {
+        "name": "valid_flag",
+        "type": "tinyint(1)",
+        "comment": "是否有效，1-有效，0-无效",
+        "is_pk": false
+      },
+      {
+        "name": "update_time",
+        "type": "timestamp",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "create_time",
+        "type": "timestamp",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "del_flag",
+        "type": "tinyint(1)",
+        "comment": "是否删除，0-未删除，1-已删除",
+        "is_pk": false
+      }
+    ]
+  },
+  "sd_datacolumn_info": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "数据列主键id",
+        "is_pk": false
+      },
+      {
+        "name": "name",
+        "type": "varchar(60)",
+        "comment": "列英文名",
+        "is_pk": false
+      },
+      {
+        "name": "chinese_name",
+        "type": "varchar(60)",
+        "comment": "列中文名",
+        "is_pk": false
+      },
+      {
+        "name": "database_name_id",
+        "type": "bigint(20)",
+        "comment": "所属数据库id",
+        "is_pk": false
+      },
+      {
+        "name": "database_name",
+        "type": "varchar(60)",
+        "comment": "所属数据库",
+        "is_pk": false
+      },
+      {
+        "name": "datatable_name_id",
+        "type": "bigint(20)",
+        "comment": "所属数据表id",
+        "is_pk": false
+      },
+      {
+        "name": "datatable_name",
+        "type": "varchar(60)",
+        "comment": "所属数据表",
+        "is_pk": false
+      },
+      {
+        "name": "type",
+        "type": "varchar(60)",
+        "comment": "字段类型",
+        "is_pk": false
+      },
+      {
+        "name": "length",
+        "type": "varchar(60)",
+        "comment": "字段长度",
+        "is_pk": false
+      },
+      {
+        "name": "column_precision",
+        "type": "varchar(20)",
+        "comment": "字段精度",
+        "is_pk": false
+      },
+      {
+        "name": "is_desensitize",
+        "type": "tinyint(1)",
+        "comment": "是否脱敏",
+        "is_pk": false
+      },
+      {
+        "name": "is_null",
+        "type": "tinyint(1)",
+        "comment": "是否为空",
+        "is_pk": false
+      },
+      {
+        "name": "safe_level",
+        "type": "tinyint(1)",
+        "comment": "安全等级",
+        "is_pk": false
+      },
+      {
+        "name": "shared_property",
+        "type": "tinyint(2)",
+        "comment": "共享属性",
+        "is_pk": false
+      },
+      {
+        "name": "open_property",
+        "type": "tinyint(2)",
+        "comment": "开放属性",
+        "is_pk": false
+      },
+      {
+        "name": "is_primary_key",
+        "type": "tinyint(1)",
+        "comment": "是否主键",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "belong_unit_id",
+        "type": "varchar(100)",
+        "comment": "所属单位id",
+        "is_pk": false
+      },
+      {
+        "name": "belong_unit",
+        "type": "varchar(100)",
+        "comment": "所属单位",
+        "is_pk": false
+      },
+      {
+        "name": "belong_system_id",
+        "type": "varchar(100)",
+        "comment": "所属系统id",
+        "is_pk": false
+      },
+      {
+        "name": "belong_system",
+        "type": "varchar(100)",
+        "comment": "所属系统",
+        "is_pk": false
+      }
+    ]
+  },
+  "sd_datasource_info": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "数据源id",
+        "is_pk": false
+      },
+      {
+        "name": "database_name",
+        "type": "varchar(60)",
+        "comment": "数据库名称",
+        "is_pk": false
+      },
+      {
+        "name": "database_type",
+        "type": "tinyint(2)",
+        "comment": "数据库类型",
+        "is_pk": false
+      },
+      {
+        "name": "host_ip",
+        "type": "varchar(60)",
+        "comment": "主机IP",
+        "is_pk": false
+      },
+      {
+        "name": "host_port",
+        "type": "varchar(10)",
+        "comment": "主机端口",
+        "is_pk": false
+      },
+      {
+        "name": "database_topic",
+        "type": "tinyint(2)",
+        "comment": "数据库主题信息",
+        "is_pk": false
+      },
+      {
+        "name": "database_importance",
+        "type": "tinyint(2)",
+        "comment": "数据库重要性  1普通 2重要",
+        "is_pk": false
+      },
+      {
+        "name": "belong_industry",
+        "type": "tinyint(2)",
+        "comment": "所属行业",
+        "is_pk": false
+      },
+      {
+        "name": "belong_unit_id",
+        "type": "varchar(100)",
+        "comment": "所属单位id",
+        "is_pk": false
+      },
+      {
+        "name": "belong_unit",
+        "type": "varchar(100)",
+        "comment": "所属单位",
+        "is_pk": false
+      },
+      {
+        "name": "belong_system_id",
+        "type": "varchar(100)",
+        "comment": "所属系统id",
+        "is_pk": false
+      },
+      {
+        "name": "belong_system",
+        "type": "varchar(100)",
+        "comment": "所属系统",
+        "is_pk": false
+      },
+      {
+        "name": "province",
+        "type": "varchar(20)",
+        "comment": "省",
+        "is_pk": false
+      },
+      {
+        "name": "city",
+        "type": "varchar(20)",
+        "comment": "市",
+        "is_pk": false
+      },
+      {
+        "name": "county",
+        "type": "varchar(20)",
+        "comment": "区",
+        "is_pk": false
+      },
+      {
+        "name": "version_number",
+        "type": "varchar(50)",
+        "comment": "版本号",
+        "is_pk": false
+      },
+      {
+        "name": "leader",
+        "type": "varchar(60)",
+        "comment": "负责人",
+        "is_pk": false
+      },
+      {
+        "name": "leader_telephone",
+        "type": "varchar(50)",
+        "comment": "负责人联系电话",
+        "is_pk": false
+      },
+      {
+        "name": "database_describe",
+        "type": "text",
+        "comment": "数据库描述",
+        "is_pk": false
+      },
+      {
+        "name": "tag",
+        "type": "varchar(255)",
+        "comment": "标签",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "safe_level",
+        "type": "tinyint(2)",
+        "comment": "安全等级",
+        "is_pk": false
+      },
+      {
+        "name": "directly_under",
+        "type": "varchar(20)",
+        "comment": "单位直属：0：其他(默认)，1：省直属，2：市直属",
+        "is_pk": false
+      }
+    ]
+  },
+  "sd_datatable_info": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "数据表主键id",
+        "is_pk": false
+      },
+      {
+        "name": "datatable_name",
+        "type": "varchar(60)",
+        "comment": "数据表英文名称",
+        "is_pk": false
+      },
+      {
+        "name": "datatable_chinese_name",
+        "type": "varchar(100)",
+        "comment": "数据表中文名称",
+        "is_pk": false
+      },
+      {
+        "name": "belong_database_id",
+        "type": "bigint(20)",
+        "comment": "所属数据库id",
+        "is_pk": false
+      },
+      {
+        "name": "belong_database",
+        "type": "varchar(60)",
+        "comment": "所属数据库",
+        "is_pk": false
+      },
+      {
+        "name": "host_ip",
+        "type": "varchar(60)",
+        "comment": "主机IP",
+        "is_pk": false
+      },
+      {
+        "name": "belong_industry",
+        "type": "tinyint(2)",
+        "comment": "所属行业",
+        "is_pk": false
+      },
+      {
+        "name": "belong_unit_id",
+        "type": "varchar(100)",
+        "comment": "所属单位id",
+        "is_pk": false
+      },
+      {
+        "name": "belong_unit",
+        "type": "varchar(100)",
+        "comment": "所属单位",
+        "is_pk": false
+      },
+      {
+        "name": "belong_system_id",
+        "type": "varchar(100)",
+        "comment": "所属系统id",
+        "is_pk": false
+      },
+      {
+        "name": "belong_system",
+        "type": "varchar(100)",
+        "comment": "所属系统",
+        "is_pk": false
+      },
+      {
+        "name": "province",
+        "type": "varchar(20)",
+        "comment": "省",
+        "is_pk": false
+      },
+      {
+        "name": "city",
+        "type": "varchar(20)",
+        "comment": "市",
+        "is_pk": false
+      },
+      {
+        "name": "county",
+        "type": "varchar(20)",
+        "comment": "区",
+        "is_pk": false
+      },
+      {
+        "name": "shared_property",
+        "type": "tinyint(2)",
+        "comment": "共享属性",
+        "is_pk": false
+      },
+      {
+        "name": "open_property",
+        "type": "tinyint(2)",
+        "comment": "开放属性",
+        "is_pk": false
+      },
+      {
+        "name": "data_area",
+        "type": "tinyint(2)",
+        "comment": "数据领域",
+        "is_pk": false
+      },
+      {
+        "name": "topic_type",
+        "type": "tinyint(2)",
+        "comment": "主题分类",
+        "is_pk": false
+      },
+      {
+        "name": "update_period",
+        "type": "tinyint(2)",
+        "comment": "更新周期",
+        "is_pk": false
+      },
+      {
+        "name": "database_importance",
+        "type": "tinyint(2)",
+        "comment": "数据表重要性",
+        "is_pk": false
+      },
+      {
+        "name": "database_describe",
+        "type": "text",
+        "comment": "数据描述",
+        "is_pk": false
+      },
+      {
+        "name": "tag",
+        "type": "varchar(100)",
+        "comment": "标签",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "directly_under",
+        "type": "varchar(20)",
+        "comment": "单位直属：0：其他(默认)，1：省直属，2：市直属",
+        "is_pk": false
+      },
+      {
+        "name": "safe_level",
+        "type": "tinyint(1)",
+        "comment": "安全等级",
+        "is_pk": false
+      }
+    ]
+  },
+  "sd_interface_info": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "接口表主键id",
+        "is_pk": false
+      },
+      {
+        "name": "interface_name",
+        "type": "varchar(60)",
+        "comment": "接口名称",
+        "is_pk": false
+      },
+      {
+        "name": "request_way",
+        "type": "tinyint(2)",
+        "comment": "请求方式",
+        "is_pk": false
+      },
+      {
+        "name": "interface_address",
+        "type": "varchar(255)",
+        "comment": "接口地址",
+        "is_pk": false
+      },
+      {
+        "name": "belong_unit_id",
+        "type": "varchar(100)",
+        "comment": "所属单位id",
+        "is_pk": false
+      },
+      {
+        "name": "belong_unit",
+        "type": "varchar(100)",
+        "comment": "所属单位",
+        "is_pk": false
+      },
+      {
+        "name": "belong_system_id",
+        "type": "varchar(100)",
+        "comment": "所属系统id",
+        "is_pk": false
+      },
+      {
+        "name": "belong_system",
+        "type": "varchar(100)",
+        "comment": "所属系统",
+        "is_pk": false
+      },
+      {
+        "name": "shared_property",
+        "type": "tinyint(2)",
+        "comment": "共享属性",
+        "is_pk": false
+      },
+      {
+        "name": "open_property",
+        "type": "tinyint(2)",
+        "comment": "开放属性",
+        "is_pk": false
+      },
+      {
+        "name": "data_area",
+        "type": "tinyint(2)",
+        "comment": "数据领域",
+        "is_pk": false
+      },
+      {
+        "name": "topic_type",
+        "type": "tinyint(2)",
+        "comment": "主题分类",
+        "is_pk": false
+      },
+      {
+        "name": "update_period",
+        "type": "tinyint(2)",
+        "comment": "更新周期",
+        "is_pk": false
+      },
+      {
+        "name": "belong_industry",
+        "type": "tinyint(2)",
+        "comment": "所属行业",
+        "is_pk": false
+      },
+      {
+        "name": "interface_importance",
+        "type": "tinyint(2)",
+        "comment": "接口重要性",
+        "is_pk": false
+      },
+      {
+        "name": "interface_describe",
+        "type": "text",
+        "comment": "接口描述",
+        "is_pk": false
+      },
+      {
+        "name": "tag",
+        "type": "varchar(100)",
+        "comment": "标签",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      },
+      {
+        "name": "directly_under",
+        "type": "varchar(20)",
+        "comment": "单位直属：0：其他(默认)，1：省直属，2：市直属",
+        "is_pk": false
+      },
+      {
+        "name": "province",
+        "type": "varchar(20)",
+        "comment": "省",
+        "is_pk": false
+      },
+      {
+        "name": "city",
+        "type": "varchar(20)",
+        "comment": "市",
+        "is_pk": false
+      },
+      {
+        "name": "county",
+        "type": "varchar(20)",
+        "comment": "区",
+        "is_pk": false
+      }
+    ]
+  },
+  "security_alarms": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "fieldName",
+        "type": "varchar(255)",
+        "comment": "字段名",
+        "is_pk": false
+      },
+      {
+        "name": "fieldName_ch",
+        "type": "varchar(255)",
+        "comment": "字段中文名",
+        "is_pk": false
+      },
+      {
+        "name": "type",
+        "type": "varchar(255)",
+        "comment": "字段类型",
+        "is_pk": false
+      },
+      {
+        "name": "fieldDescribe",
+        "type": "text",
+        "comment": "字段描述",
+        "is_pk": false
+      },
+      {
+        "name": "flag",
+        "type": "varchar(255)",
+        "comment": "标志类型",
+        "is_pk": false
+      },
+      {
+        "name": "isagg",
+        "type": "tinyint(4)",
+        "comment": "是否聚合",
+        "is_pk": false
+      },
+      {
+        "name": "isFactory",
+        "type": "tinyint(4)",
+        "comment": "是否为出场字段",
+        "is_pk": false
+      },
+      {
+        "name": "isUsed",
+        "type": "tinyint(12)",
+        "comment": "使用次数",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "security_alarms_value": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "tablename",
+        "type": "varchar(255)",
+        "comment": "表名",
+        "is_pk": false
+      },
+      {
+        "name": "name_key",
+        "type": "varchar(255)",
+        "comment": "字段值",
+        "is_pk": false
+      },
+      {
+        "name": "name_ch",
+        "type": "varchar(255)",
+        "comment": "字段值中文",
+        "is_pk": false
+      },
+      {
+        "name": "name_describe",
+        "type": "text",
+        "comment": "字段值描述",
+        "is_pk": false
+      },
+      {
+        "name": "sign",
+        "type": "bigint(10)",
+        "comment": "标签",
+        "is_pk": false
+      },
+      {
+        "name": "isFactory",
+        "type": "tinyint(4)",
+        "comment": "是否为出厂",
+        "is_pk": false
+      },
+      {
+        "name": "parentKey",
+        "type": "varchar(255)",
+        "comment": "父标签",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "security_events": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "fieldName",
+        "type": "varchar(255)",
+        "comment": "字段名",
+        "is_pk": false
+      },
+      {
+        "name": "fieldName_ch",
+        "type": "varchar(255)",
+        "comment": "字段中文名",
+        "is_pk": false
+      },
+      {
+        "name": "type",
+        "type": "varchar(255)",
+        "comment": "字段类型",
+        "is_pk": false
+      },
+      {
+        "name": "fieldDescribe",
+        "type": "text",
+        "comment": "字段描述",
+        "is_pk": false
+      },
+      {
+        "name": "flag",
+        "type": "varchar(255)",
+        "comment": "标志类型",
+        "is_pk": false
+      },
+      {
+        "name": "isagg",
+        "type": "tinyint(4)",
+        "comment": "是否聚合",
+        "is_pk": false
+      },
+      {
+        "name": "isFactory",
+        "type": "tinyint(4)",
+        "comment": "是否为出场字段",
+        "is_pk": false
+      },
+      {
+        "name": "isUsed",
+        "type": "tinyint(12)",
+        "comment": "使用次数",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "security_events_value": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "tablename",
+        "type": "varchar(255)",
+        "comment": "表名",
+        "is_pk": false
+      },
+      {
+        "name": "name_key",
+        "type": "varchar(255)",
+        "comment": "字段值",
+        "is_pk": false
+      },
+      {
+        "name": "name_ch",
+        "type": "varchar(255)",
+        "comment": "字段值中文",
+        "is_pk": false
+      },
+      {
+        "name": "name_describe",
+        "type": "text",
+        "comment": "字段值描述",
+        "is_pk": false
+      },
+      {
+        "name": "sign",
+        "type": "bigint(10)",
+        "comment": "标签",
+        "is_pk": false
+      },
+      {
+        "name": "isFactory",
+        "type": "tinyint(4)",
+        "comment": "是否为出厂",
+        "is_pk": false
+      },
+      {
+        "name": "parentKey",
+        "type": "varchar(255)",
+        "comment": "父标签",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "security_logs_value": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "tablename",
+        "type": "varchar(255)",
+        "comment": "表名",
+        "is_pk": false
+      },
+      {
+        "name": "name_key",
+        "type": "varchar(255)",
+        "comment": "字段值",
+        "is_pk": false
+      },
+      {
+        "name": "name_ch",
+        "type": "varchar(255)",
+        "comment": "字段值中文",
+        "is_pk": false
+      },
+      {
+        "name": "name_describe",
+        "type": "text",
+        "comment": "字段值描述",
+        "is_pk": false
+      },
+      {
+        "name": "sign",
+        "type": "bigint(10)",
+        "comment": "标签",
+        "is_pk": false
+      },
+      {
+        "name": "isFactory",
+        "type": "tinyint(4)",
+        "comment": "是否为出厂",
+        "is_pk": false
+      },
+      {
+        "name": "parentKey",
+        "type": "varchar(255)",
+        "comment": "父标签",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "security_vul_lib": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "scanner_type",
+        "type": "varchar(64)",
+        "comment": "识别来源",
+        "is_pk": false
+      },
+      {
+        "name": "data_from_by_user",
+        "type": "varchar(64)",
+        "comment": "数据来源",
+        "is_pk": false
+      },
+      {
+        "name": "issue_name",
+        "type": "varchar(256)",
+        "comment": "漏洞名称",
+        "is_pk": false
+      },
+      {
+        "name": "issue_level",
+        "type": "varchar(64)",
+        "comment": "漏洞等级",
+        "is_pk": false
+      },
+      {
+        "name": "type",
+        "type": "varchar(64)",
+        "comment": "漏洞分类",
+        "is_pk": false
+      },
+      {
+        "name": "issue_description",
+        "type": "varchar(2096)",
+        "comment": "详细描述",
+        "is_pk": false
+      },
+      {
+        "name": "issue_solution",
+        "type": "varchar(2096)",
+        "comment": "解决方案",
+        "is_pk": false
+      },
+      {
+        "name": "cve_id",
+        "type": "varchar(64)",
+        "comment": "cveId",
+        "is_pk": false
+      },
+      {
+        "name": "cnnvd_id",
+        "type": "varchar(64)",
+        "comment": "cnnvdId",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "修改时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      },
+      {
+        "name": "issue_poc",
+        "type": "varchar(2096)",
+        "comment": "漏洞poc",
+        "is_pk": false
+      },
+      {
+        "name": "attach_files",
+        "type": "text",
+        "comment": "附件",
+        "is_pk": false
+      },
+      {
+        "name": "fill_person",
+        "type": "varchar(100)",
+        "comment": "数据录入人员",
+        "is_pk": false
+      },
+      {
+        "name": "issue_use",
+        "type": "varchar(2096)",
+        "comment": "漏洞利用",
+        "is_pk": false
+      },
+      {
+        "name": "fill_user_id",
+        "type": "bigint(20)",
+        "comment": "数据录入人员用户id",
+        "is_pk": false
+      }
+    ]
+  },
+  "security_vul_lib_product": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "vul_id",
+        "type": "bigint(20)",
+        "comment": "漏洞库表ID",
+        "is_pk": false
+      },
+      {
+        "name": "part",
+        "type": "varchar(64)",
+        "comment": "部件",
+        "is_pk": false
+      },
+      {
+        "name": "vendor",
+        "type": "varchar(64)",
+        "comment": "生产厂商",
+        "is_pk": false
+      },
+      {
+        "name": "product",
+        "type": "varchar(256)",
+        "comment": "产品名称",
+        "is_pk": false
+      },
+      {
+        "name": "version",
+        "type": "varchar(64)",
+        "comment": "产品版本",
+        "is_pk": false
+      },
+      {
+        "name": "update",
+        "type": "varchar(64)",
+        "comment": "更新版本",
+        "is_pk": false
+      },
+      {
+        "name": "edition",
+        "type": "varchar(64)",
+        "comment": "适用版本",
+        "is_pk": false
+      },
+      {
+        "name": "language",
+        "type": "varchar(64)",
+        "comment": "界面语言",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "修改时间",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_create",
+        "type": "datetime",
+        "comment": "创建时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "security_vul_lib_ref": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(20)",
+        "comment": "主键",
+        "is_pk": false
+      },
+      {
+        "name": "vul_id",
+        "type": "bigint(20)",
+        "comment": "漏洞库表ID",
+        "is_pk": false
+      },
+      {
+        "name": "name",
+        "type": "varchar(64)",
+        "comment": "名称",
+        "is_pk": false
+      },
+      {
+        "name": "source",
+        "type": "varchar(64)",
+        "comment": "来源",
+        "is_pk": false
+      },
+      {
+        "name": "url",
+        "type": "varchar(256)",
+        "comment": "URL",
+        "is_pk": false
+      }
+    ]
+  },
+  "supply_chain": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "varchar(100)",
+        "comment": "主键，唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "supply_chain_dalei",
+        "type": "int(11)",
+        "comment": "关键供应链大类",
+        "is_pk": false
+      },
+      {
+        "name": "supply_chain_xiaolei",
+        "type": "int(11)",
+        "comment": "关键供应链小类",
+        "is_pk": false
+      },
+      {
+        "name": "product",
+        "type": "varchar(100)",
+        "comment": "产品",
+        "is_pk": false
+      },
+      {
+        "name": "manufacturer",
+        "type": "varchar(100)",
+        "comment": "厂商名称",
+        "is_pk": false
+      },
+      {
+        "name": "model",
+        "type": "varchar(100)",
+        "comment": "产品型号",
+        "is_pk": false
+      },
+      {
+        "name": "version",
+        "type": "varchar(100)",
+        "comment": "软件(固件)版本",
+        "is_pk": false
+      },
+      {
+        "name": "deployment_location",
+        "type": "varchar(50)",
+        "comment": "部署位置（互联网/专网/内网）",
+        "is_pk": false
+      },
+      {
+        "name": "updatetime",
+        "type": "datetime",
+        "comment": "修改时间",
+        "is_pk": false
+      },
+      {
+        "name": "company_id",
+        "type": "varchar(100)",
+        "comment": "创建单位，全息档案id",
+        "is_pk": false
+      },
+      {
+        "name": "is_delete",
+        "type": "int(11)",
+        "comment": "删除标识 0 正常 1 删除",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "同步时间",
+        "is_pk": false
+      }
+    ]
+  },
+  "supply_chain_dalei": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "int(11)",
+        "comment": "主键，唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "supply_chain",
+        "type": "varchar(255)",
+        "comment": "关键供应链",
+        "is_pk": false
+      },
+      {
+        "name": "supply_chain_describe",
+        "type": "varchar(255)",
+        "comment": "描述",
+        "is_pk": false
+      }
+    ]
+  },
+  "supply_chain_xiaolei": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "int(11)",
+        "comment": "主键，唯一标识",
+        "is_pk": false
+      },
+      {
+        "name": "dalei_id",
+        "type": "int(11)",
+        "comment": "大类id",
+        "is_pk": false
+      },
+      {
+        "name": "classification",
+        "type": "varchar(50)",
+        "comment": "小分类",
+        "is_pk": false
+      },
+      {
+        "name": "example",
+        "type": "varchar(255)",
+        "comment": "产品示例",
+        "is_pk": false
+      }
+    ]
+  },
+  "sys_dictionary": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "bigint(19)",
+        "comment": "字典表ID",
+        "is_pk": true
+      },
+      {
+        "name": "code",
+        "type": "varchar(255)",
+        "comment": "代码",
+        "is_pk": false
+      },
+      {
+        "name": "type",
+        "type": "varchar(255)",
+        "comment": "字典类型",
+        "is_pk": false
+      },
+      {
+        "name": "name",
+        "type": "varchar(255)",
+        "comment": "名称展示",
+        "is_pk": false
+      },
+      {
+        "name": "sort",
+        "type": "bigint(19)",
+        "comment": "排序",
+        "is_pk": false
+      }
+    ]
+  },
+  "t_ab_area_coordinates": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "int(11)",
+        "comment": "ID",
+        "is_pk": true
+      },
+      {
+        "name": "pid",
+        "type": "int(11)",
+        "comment": "父id",
+        "is_pk": false
+      },
+      {
+        "name": "shortname",
+        "type": "varchar(100)",
+        "comment": "简称",
+        "is_pk": false
+      },
+      {
+        "name": "name",
+        "type": "varchar(100)",
+        "comment": "名称",
+        "is_pk": false
+      },
+      {
+        "name": "merger_name",
+        "type": "varchar(255)",
+        "comment": "全称",
+        "is_pk": false
+      },
+      {
+        "name": "level",
+        "type": "tinyint(4)",
+        "comment": "层级 0 1 2 省市区县",
+        "is_pk": false
+      },
+      {
+        "name": "pinyin",
+        "type": "varchar(100)",
+        "comment": "拼音",
+        "is_pk": false
+      },
+      {
+        "name": "code",
+        "type": "varchar(100)",
+        "comment": "长途区号",
+        "is_pk": false
+      },
+      {
+        "name": "zip_code",
+        "type": "varchar(100)",
+        "comment": "邮编",
+        "is_pk": false
+      },
+      {
+        "name": "first",
+        "type": "varchar(50)",
+        "comment": "首字母",
+        "is_pk": false
+      },
+      {
+        "name": "lng",
+        "type": "varchar(100)",
+        "comment": "经度",
+        "is_pk": false
+      },
+      {
+        "name": "lat",
+        "type": "varchar(100)",
+        "comment": "纬度",
+        "is_pk": false
+      },
+      {
+        "name": "gmt_modified",
+        "type": "datetime",
+        "comment": "更新时间",
+        "is_pk": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "Employees": {
+    "columns": [
+      {
+        "name": "EmployeeID",
+        "type": "int",
+        "nullable": false,
+        "is_pk": false
+      },
+      {
+        "name": "LastName",
+        "type": "nvarchar",
+        "nullable": false,
+        "is_pk": false
+      },
+      {
+        "name": "FirstName",
+        "type": "nvarchar",
+        "nullable": false,
+        "is_pk": false
+      },
+      {
+        "name": "Title",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "TitleOfCourtesy",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "BirthDate",
+        "type": "datetime",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "HireDate",
+        "type": "datetime",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Address",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "City",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Region",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "PostalCode",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Country",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "HomePhone",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Extension",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Photo",
+        "type": "image",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Notes",
+        "type": "ntext",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "ReportsTo",
+        "type": "int",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "PhotoPath",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      }
+    ],
+    "constraints": []
+  },
+  "Categories": {
+    "columns": [
+      {
+        "name": "CategoryID",
+        "type": "int",
+        "nullable": false,
+        "is_pk": false
+      },
+      {
+        "name": "CategoryName",
+        "type": "nvarchar",
+        "nullable": false,
+        "is_pk": false
+      },
+      {
+        "name": "Description",
+        "type": "ntext",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Picture",
+        "type": "image",
+        "nullable": true,
+        "is_pk": false
+      }
+    ],
+    "constraints": []
+  },
+  "Customers": {
+    "columns": [
+      {
+        "name": "CustomerID",
+        "type": "nchar",
+        "nullable": false,
+        "is_pk": false
+      },
+      {
+        "name": "CompanyName",
+        "type": "nvarchar",
+        "nullable": false,
+        "is_pk": false
+      },
+      {
+        "name": "ContactName",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "ContactTitle",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Address",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "City",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Region",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "PostalCode",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Country",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Phone",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Fax",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      }
+    ],
+    "constraints": []
+  },
+  "Shippers": {
+    "columns": [
+      {
+        "name": "ShipperID",
+        "type": "int",
+        "nullable": false,
+        "is_pk": false
+      },
+      {
+        "name": "CompanyName",
+        "type": "nvarchar",
+        "nullable": false,
+        "is_pk": false
+      },
+      {
+        "name": "Phone",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      }
+    ],
+    "constraints": []
+  },
+  "Suppliers": {
+    "columns": [
+      {
+        "name": "SupplierID",
+        "type": "int",
+        "nullable": false,
+        "is_pk": false
+      },
+      {
+        "name": "CompanyName",
+        "type": "nvarchar",
+        "nullable": false,
+        "is_pk": false
+      },
+      {
+        "name": "ContactName",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "ContactTitle",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Address",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "City",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Region",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "PostalCode",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Country",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Phone",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Fax",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "HomePage",
+        "type": "ntext",
+        "nullable": true,
+        "is_pk": false
+      }
+    ],
+    "constraints": []
+  },
+  "Orders": {
+    "columns": [
+      {
+        "name": "OrderID",
+        "type": "int",
+        "nullable": false,
+        "is_pk": false
+      },
+      {
+        "name": "CustomerID",
+        "type": "nchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "EmployeeID",
+        "type": "int",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "OrderDate",
+        "type": "datetime",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "RequiredDate",
+        "type": "datetime",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "ShippedDate",
+        "type": "datetime",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "ShipVia",
+        "type": "int",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Freight",
+        "type": "money",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "ShipName",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "ShipAddress",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "ShipCity",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "ShipRegion",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "ShipPostalCode",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "ShipCountry",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      }
+    ],
+    "constraints": []
+  },
+  "Products": {
+    "columns": [
+      {
+        "name": "ProductID",
+        "type": "int",
+        "nullable": false,
+        "is_pk": false
+      },
+      {
+        "name": "ProductName",
+        "type": "nvarchar",
+        "nullable": false,
+        "is_pk": false
+      },
+      {
+        "name": "SupplierID",
+        "type": "int",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "CategoryID",
+        "type": "int",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "QuantityPerUnit",
+        "type": "nvarchar",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "UnitPrice",
+        "type": "money",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "UnitsInStock",
+        "type": "smallint",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "UnitsOnOrder",
+        "type": "smallint",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "ReorderLevel",
+        "type": "smallint",
+        "nullable": true,
+        "is_pk": false
+      },
+      {
+        "name": "Discontinued",
+        "type": "bit",
+        "nullable": false,
+        "is_pk": false
+      }
+    ],
+    "constraints": []
+  }
+}

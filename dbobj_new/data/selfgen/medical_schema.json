@@ -1,0 +1,489 @@
+{
+  "patient_info": {
+    "fields": [
+      {
+        "field_name": "patient_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "患者编号",
+        "sample_values": [
+          "PAT001",
+          "PAT002",
+          "PAT003"
+        ],
+        "is_primary_key": true,
+        "is_foreign_key": false,
+        "null_ratio": 0.0095,
+        "unique_ratio": 0.4608,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户编号"
+      },
+      {
+        "field_name": "patient_name",
+        "data_type": "VARCHAR(100)",
+        "comment": "患者姓名",
+        "sample_values": [
+          "张医生",
+          "李患者",
+          "王患者"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0068,
+        "unique_ratio": 0.2162,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户姓名"
+      },
+      {
+        "field_name": "id_card_no",
+        "data_type": "VARCHAR(18)",
+        "comment": "身份证号",
+        "sample_values": [
+          "110101199001011234",
+          "320102198506157890"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0095,
+        "unique_ratio": 0.4798,
+        "true_tech_label": "STRING",
+        "true_sem_label": "身份证号"
+      },
+      {
+        "field_name": "phone_no",
+        "data_type": "VARCHAR(20)",
+        "comment": "手机号码",
+        "sample_values": [
+          "13800138000",
+          "13912345678"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0054,
+        "unique_ratio": 0.479,
+        "true_tech_label": "STRING",
+        "true_sem_label": "联系电话"
+      },
+      {
+        "field_name": "gender_code",
+        "data_type": "CHAR(1)",
+        "comment": "性别编码",
+        "sample_values": [
+          "1",
+          "2",
+          "1"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0051,
+        "unique_ratio": 0.2975,
+        "true_tech_label": "STRING",
+        "true_sem_label": "性别"
+      },
+      {
+        "field_name": "birthday",
+        "data_type": "DATE",
+        "comment": "出生日期",
+        "sample_values": [
+          "1990-01-01",
+          "1985-06-15",
+          "1975-12-30"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0028,
+        "unique_ratio": 0.1143,
+        "true_tech_label": "DATE",
+        "true_sem_label": "出生日期"
+      },
+      {
+        "field_name": "blood_type",
+        "data_type": "VARCHAR(5)",
+        "comment": "血型",
+        "sample_values": [
+          "A",
+          "B",
+          "O",
+          "AB"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0065,
+        "unique_ratio": 0.4052,
+        "true_tech_label": "STRING",
+        "true_sem_label": "其他"
+      },
+      {
+        "field_name": "address_full",
+        "data_type": "VARCHAR(500)",
+        "comment": "家庭住址",
+        "sample_values": [
+          "北京市朝阳区...",
+          "上海市浦东新区..."
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0011,
+        "unique_ratio": 0.0395,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户地址"
+      },
+      {
+        "field_name": "emergency_contact",
+        "data_type": "VARCHAR(50)",
+        "comment": "紧急联系人",
+        "sample_values": [
+          "李某",
+          "王某"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0014,
+        "unique_ratio": 0.1262,
+        "true_tech_label": "STRING",
+        "true_sem_label": "其他"
+      }
+    ]
+  },
+  "diagnosis_record": {
+    "fields": [
+      {
+        "field_name": "diag_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "诊断编号",
+        "sample_values": [
+          "D202301001",
+          "D202301002"
+        ],
+        "is_primary_key": true,
+        "is_foreign_key": false,
+        "null_ratio": 0.008,
+        "unique_ratio": 0.132,
+        "true_tech_label": "STRING",
+        "true_sem_label": "交易流水号"
+      },
+      {
+        "field_name": "patient_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "患者编号",
+        "sample_values": [
+          "PAT001",
+          "PAT002"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0087,
+        "unique_ratio": 0.3468,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户编号"
+      },
+      {
+        "field_name": "doctor_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "医生编号",
+        "sample_values": [
+          "DOC001",
+          "DOC002"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0076,
+        "unique_ratio": 0.053,
+        "true_tech_label": "STRING",
+        "true_sem_label": "员工编号"
+      },
+      {
+        "field_name": "diagnosis_code",
+        "data_type": "VARCHAR(20)",
+        "comment": "诊断编码(ICD)",
+        "sample_values": [
+          "J00",
+          "I10",
+          "E11"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0049,
+        "unique_ratio": 0.3136,
+        "true_tech_label": "STRING",
+        "true_sem_label": "产品编号"
+      },
+      {
+        "field_name": "diagnosis_desc",
+        "data_type": "VARCHAR(500)",
+        "comment": "诊断描述",
+        "sample_values": [
+          "急性鼻咽炎",
+          "原发性高血压",
+          "2型糖尿病"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0076,
+        "unique_ratio": 0.3844,
+        "true_tech_label": "STRING",
+        "true_sem_label": "其他"
+      },
+      {
+        "field_name": "diag_date",
+        "data_type": "DATE",
+        "comment": "诊断日期",
+        "sample_values": [
+          "2023-01-15",
+          "2023-02-20",
+          "2023-03-10"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0067,
+        "unique_ratio": 0.2069,
+        "true_tech_label": "DATE",
+        "true_sem_label": "订单日期"
+      },
+      {
+        "field_name": "department",
+        "data_type": "VARCHAR(50)",
+        "comment": "科室",
+        "sample_values": [
+          "呼吸内科",
+          "心血管内科",
+          "内分泌科"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.007,
+        "unique_ratio": 0.0104,
+        "true_tech_label": "STRING",
+        "true_sem_label": "部门名称"
+      }
+    ]
+  },
+  "prescription": {
+    "fields": [
+      {
+        "field_name": "pres_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "处方编号",
+        "sample_values": [
+          "PRE001",
+          "PRE002",
+          "PRE003"
+        ],
+        "is_primary_key": true,
+        "is_foreign_key": false,
+        "null_ratio": 0.0087,
+        "unique_ratio": 0.0948,
+        "true_tech_label": "STRING",
+        "true_sem_label": "合同编号"
+      },
+      {
+        "field_name": "patient_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "患者编号",
+        "sample_values": [
+          "PAT001",
+          "PAT002"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0087,
+        "unique_ratio": 0.4408,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户编号"
+      },
+      {
+        "field_name": "doctor_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "医生编号",
+        "sample_values": [
+          "DOC001",
+          "DOC002"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0096,
+        "unique_ratio": 0.2195,
+        "true_tech_label": "STRING",
+        "true_sem_label": "员工编号"
+      },
+      {
+        "field_name": "drug_name",
+        "data_type": "VARCHAR(200)",
+        "comment": "药品名称",
+        "sample_values": [
+          "阿莫西林胶囊",
+          "硝苯地平片",
+          "二甲双胍片"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0098,
+        "unique_ratio": 0.2796,
+        "true_tech_label": "STRING",
+        "true_sem_label": "产品名称"
+      },
+      {
+        "field_name": "dosage",
+        "data_type": "VARCHAR(50)",
+        "comment": "用法用量",
+        "sample_values": [
+          "0.5g tid",
+          "10mg qd",
+          "0.5g tid"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0014,
+        "unique_ratio": 0.2414,
+        "true_tech_label": "STRING",
+        "true_sem_label": "其他"
+      },
+      {
+        "field_name": "total_cost",
+        "data_type": "DECIMAL(10,2)",
+        "comment": "总费用",
+        "sample_values": [
+          "128.50",
+          "256.00",
+          "89.90"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0055,
+        "unique_ratio": 0.1305,
+        "true_tech_label": "FLOAT",
+        "true_sem_label": "交易金额"
+      },
+      {
+        "field_name": "pres_date",
+        "data_type": "DATE",
+        "comment": "开方日期",
+        "sample_values": [
+          "2023-01-15",
+          "2023-02-20",
+          "2023-03-10"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0058,
+        "unique_ratio": 0.0036,
+        "true_tech_label": "DATE",
+        "true_sem_label": "合同日期"
+      },
+      {
+        "field_name": "pharmacy_remark",
+        "data_type": "VARCHAR(500)",
+        "comment": "药房备注",
+        "sample_values": [
+          "已发药",
+          "缺药未发",
+          "已发药"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0092,
+        "unique_ratio": 0.2167,
+        "true_tech_label": "STRING",
+        "true_sem_label": "其他"
+      }
+    ]
+  },
+  "employee_info": {
+    "fields": [
+      {
+        "field_name": "emp_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "员工编号",
+        "sample_values": [
+          "DOC001",
+          "DOC002",
+          "NUR001"
+        ],
+        "is_primary_key": true,
+        "is_foreign_key": false,
+        "null_ratio": 0.0064,
+        "unique_ratio": 0.1473,
+        "true_tech_label": "STRING",
+        "true_sem_label": "员工编号"
+      },
+      {
+        "field_name": "emp_name",
+        "data_type": "VARCHAR(100)",
+        "comment": "员工姓名",
+        "sample_values": [
+          "赵医生",
+          "钱医生",
+          "孙护士"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0064,
+        "unique_ratio": 0.0881,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户姓名"
+      },
+      {
+        "field_name": "dept_name",
+        "data_type": "VARCHAR(50)",
+        "comment": "部门名称",
+        "sample_values": [
+          "呼吸内科",
+          "心血管内科",
+          "护理部"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.008,
+        "unique_ratio": 0.2454,
+        "true_tech_label": "STRING",
+        "true_sem_label": "部门名称"
+      },
+      {
+        "field_name": "position",
+        "data_type": "VARCHAR(50)",
+        "comment": "岗位名称",
+        "sample_values": [
+          "主任医师",
+          "主治医师",
+          "护士长"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0081,
+        "unique_ratio": 0.4168,
+        "true_tech_label": "STRING",
+        "true_sem_label": "岗位名称"
+      },
+      {
+        "field_name": "hire_date",
+        "data_type": "DATE",
+        "comment": "入职日期",
+        "sample_values": [
+          "2010-03-01",
+          "2015-07-15",
+          "2012-01-01"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0077,
+        "unique_ratio": 0.1639,
+        "true_tech_label": "DATE",
+        "true_sem_label": "入职日期"
+      },
+      {
+        "field_name": "emp_email",
+        "data_type": "VARCHAR(100)",
+        "comment": "邮箱",
+        "sample_values": [
+          "zhao@hospital.com",
+          "qian@hospital.com"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0019,
+        "unique_ratio": 0.3073,
+        "true_tech_label": "STRING",
+        "true_sem_label": "邮箱地址"
+      }
+    ]
+  }
+}

@@ -1,0 +1,525 @@
+{
+  "customer_info": {
+    "fields": [
+      {
+        "field_name": "cust_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "客户编号",
+        "sample_values": [
+          "C001",
+          "C002",
+          "C003",
+          "C004"
+        ],
+        "is_primary_key": true,
+        "is_foreign_key": false,
+        "null_ratio": 0.0081,
+        "unique_ratio": 0.0922,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户编号"
+      },
+      {
+        "field_name": "cust_name",
+        "data_type": "VARCHAR(100)",
+        "comment": "客户姓名",
+        "sample_values": [
+          "张三",
+          "李四",
+          "王五"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0003,
+        "unique_ratio": 0.2263,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户姓名"
+      },
+      {
+        "field_name": "id_card",
+        "data_type": "VARCHAR(18)",
+        "comment": "身份证号",
+        "sample_values": [
+          "110101199001011234",
+          "320102198506157890"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0031,
+        "unique_ratio": 0.1838,
+        "true_tech_label": "STRING",
+        "true_sem_label": "身份证号"
+      },
+      {
+        "field_name": "phone",
+        "data_type": "VARCHAR(20)",
+        "comment": "联系电话",
+        "sample_values": [
+          "13800138000",
+          "13912345678"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0017,
+        "unique_ratio": 0.0849,
+        "true_tech_label": "STRING",
+        "true_sem_label": "联系电话"
+      },
+      {
+        "field_name": "email",
+        "data_type": "VARCHAR(100)",
+        "comment": "邮箱地址",
+        "sample_values": [
+          "zhang@example.com",
+          "li@bank.com"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0086,
+        "unique_ratio": 0.4477,
+        "true_tech_label": "STRING",
+        "true_sem_label": "邮箱地址"
+      },
+      {
+        "field_name": "address",
+        "data_type": "VARCHAR(500)",
+        "comment": "客户地址",
+        "sample_values": [
+          "北京市朝阳区...",
+          "上海市浦东新区..."
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0011,
+        "unique_ratio": 0.4847,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户地址"
+      },
+      {
+        "field_name": "gender",
+        "data_type": "CHAR(1)",
+        "comment": "性别",
+        "sample_values": [
+          "M",
+          "F",
+          "M"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0054,
+        "unique_ratio": 0.027,
+        "true_tech_label": "STRING",
+        "true_sem_label": "性别"
+      },
+      {
+        "field_name": "birth_date",
+        "data_type": "DATE",
+        "comment": "出生日期",
+        "sample_values": [
+          "1990-01-01",
+          "1985-06-15"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0003,
+        "unique_ratio": 0.0777,
+        "true_tech_label": "DATE",
+        "true_sem_label": "出生日期"
+      },
+      {
+        "field_name": "cust_type",
+        "data_type": "VARCHAR(20)",
+        "comment": "客户类型",
+        "sample_values": [
+          "个人",
+          "企业",
+          "个人"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0027,
+        "unique_ratio": 0.1915,
+        "true_tech_label": "STRING",
+        "true_sem_label": "其他"
+      }
+    ]
+  },
+  "account_info": {
+    "fields": [
+      {
+        "field_name": "acct_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "账户编号",
+        "sample_values": [
+          "A10001",
+          "A10002",
+          "A10003"
+        ],
+        "is_primary_key": true,
+        "is_foreign_key": false,
+        "null_ratio": 0.0064,
+        "unique_ratio": 0.4941,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户编号"
+      },
+      {
+        "field_name": "cust_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "客户编号",
+        "sample_values": [
+          "C001",
+          "C002",
+          "C003"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0003,
+        "unique_ratio": 0.4607,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户编号"
+      },
+      {
+        "field_name": "acct_type",
+        "data_type": "VARCHAR(20)",
+        "comment": "账户类型",
+        "sample_values": [
+          "储蓄账户",
+          "信用卡账户",
+          "贷款账户"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0025,
+        "unique_ratio": 0.4474,
+        "true_tech_label": "STRING",
+        "true_sem_label": "其他"
+      },
+      {
+        "field_name": "open_date",
+        "data_type": "DATE",
+        "comment": "开户日期",
+        "sample_values": [
+          "2020-01-15",
+          "2021-03-20",
+          "2022-06-01"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0053,
+        "unique_ratio": 0.1815,
+        "true_tech_label": "DATE",
+        "true_sem_label": "订单日期"
+      },
+      {
+        "field_name": "balance",
+        "data_type": "DECIMAL(18,2)",
+        "comment": "账户余额",
+        "sample_values": [
+          "100000.00",
+          "50000.00",
+          "250000.00"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0057,
+        "unique_ratio": 0.4837,
+        "true_tech_label": "FLOAT",
+        "true_sem_label": "订单金额"
+      },
+      {
+        "field_name": "currency",
+        "data_type": "CHAR(3)",
+        "comment": "币种",
+        "sample_values": [
+          "CNY",
+          "USD",
+          "CNY"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0035,
+        "unique_ratio": 0.0063,
+        "true_tech_label": "STRING",
+        "true_sem_label": "其他"
+      },
+      {
+        "field_name": "status",
+        "data_type": "VARCHAR(10)",
+        "comment": "账户状态",
+        "sample_values": [
+          "正常",
+          "冻结",
+          "注销"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0097,
+        "unique_ratio": 0.1317,
+        "true_tech_label": "STRING",
+        "true_sem_label": "订单状态"
+      }
+    ]
+  },
+  "transaction_log": {
+    "fields": [
+      {
+        "field_name": "txn_id",
+        "data_type": "VARCHAR(64)",
+        "comment": "交易流水号",
+        "sample_values": [
+          "T20230101001",
+          "T20230101002"
+        ],
+        "is_primary_key": true,
+        "is_foreign_key": false,
+        "null_ratio": 0.0089,
+        "unique_ratio": 0.3472,
+        "true_tech_label": "STRING",
+        "true_sem_label": "交易流水号"
+      },
+      {
+        "field_name": "acct_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "账户编号",
+        "sample_values": [
+          "A10001",
+          "A10002"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0043,
+        "unique_ratio": 0.2286,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户编号"
+      },
+      {
+        "field_name": "txn_type",
+        "data_type": "VARCHAR(20)",
+        "comment": "交易类型",
+        "sample_values": [
+          "存款",
+          "取款",
+          "转账",
+          "消费"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0019,
+        "unique_ratio": 0.1773,
+        "true_tech_label": "STRING",
+        "true_sem_label": "操作类型"
+      },
+      {
+        "field_name": "txn_amount",
+        "data_type": "DECIMAL(18,2)",
+        "comment": "交易金额",
+        "sample_values": [
+          "1000.00",
+          "50000.00",
+          "200.00"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0097,
+        "unique_ratio": 0.2767,
+        "true_tech_label": "FLOAT",
+        "true_sem_label": "交易金额"
+      },
+      {
+        "field_name": "txn_time",
+        "data_type": "TIMESTAMP",
+        "comment": "交易时间",
+        "sample_values": [
+          "2023-01-01 10:00:00",
+          "2023-01-02 14:30:00"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0013,
+        "unique_ratio": 0.0769,
+        "true_tech_label": "TIMESTAMP",
+        "true_sem_label": "交易时间"
+      },
+      {
+        "field_name": "counterparty",
+        "data_type": "VARCHAR(100)",
+        "comment": "交易对手",
+        "sample_values": [
+          "商户A",
+          "个人B",
+          "公司C"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0048,
+        "unique_ratio": 0.0802,
+        "true_tech_label": "STRING",
+        "true_sem_label": "供应商名称"
+      },
+      {
+        "field_name": "remark",
+        "data_type": "VARCHAR(500)",
+        "comment": "交易备注",
+        "sample_values": [
+          "工资入账",
+          "购物消费",
+          "转账给朋友"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0045,
+        "unique_ratio": 0.2827,
+        "true_tech_label": "STRING",
+        "true_sem_label": "其他"
+      }
+    ]
+  },
+  "loan_info": {
+    "fields": [
+      {
+        "field_name": "loan_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "贷款编号",
+        "sample_values": [
+          "L001",
+          "L002",
+          "L003"
+        ],
+        "is_primary_key": true,
+        "is_foreign_key": false,
+        "null_ratio": 0.0077,
+        "unique_ratio": 0.2176,
+        "true_tech_label": "STRING",
+        "true_sem_label": "合同编号"
+      },
+      {
+        "field_name": "cust_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "客户编号",
+        "sample_values": [
+          "C001",
+          "C002"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0005,
+        "unique_ratio": 0.3773,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户编号"
+      },
+      {
+        "field_name": "loan_amount",
+        "data_type": "DECIMAL(18,2)",
+        "comment": "贷款金额",
+        "sample_values": [
+          "500000.00",
+          "1000000.00",
+          "200000.00"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0068,
+        "unique_ratio": 0.1032,
+        "true_tech_label": "FLOAT",
+        "true_sem_label": "合同金额"
+      },
+      {
+        "field_name": "loan_term",
+        "data_type": "INT",
+        "comment": "贷款期限(月)",
+        "sample_values": [
+          12,
+          24,
+          36,
+          60
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0048,
+        "unique_ratio": 0.0655,
+        "true_tech_label": "INTEGER",
+        "true_sem_label": "其他"
+      },
+      {
+        "field_name": "interest_rate",
+        "data_type": "DECIMAL(5,2)",
+        "comment": "贷款利率",
+        "sample_values": [
+          "4.35",
+          "4.75",
+          "5.00"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.007,
+        "unique_ratio": 0.2411,
+        "true_tech_label": "FLOAT",
+        "true_sem_label": "其他"
+      },
+      {
+        "field_name": "start_date",
+        "data_type": "DATE",
+        "comment": "贷款起始日",
+        "sample_values": [
+          "2023-01-01",
+          "2023-03-15",
+          "2023-06-01"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.008,
+        "unique_ratio": 0.2972,
+        "true_tech_label": "DATE",
+        "true_sem_label": "合同日期"
+      },
+      {
+        "field_name": "end_date",
+        "data_type": "DATE",
+        "comment": "贷款到期日",
+        "sample_values": [
+          "2024-01-01",
+          "2025-03-15",
+          "2026-06-01"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0073,
+        "unique_ratio": 0.1585,
+        "true_tech_label": "DATE",
+        "true_sem_label": "合同日期"
+      },
+      {
+        "field_name": "collateral",
+        "data_type": "VARCHAR(200)",
+        "comment": "抵押物",
+        "sample_values": [
+          "房产",
+          "车辆",
+          "无"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.009,
+        "unique_ratio": 0.0579,
+        "true_tech_label": "STRING",
+        "true_sem_label": "其他"
+      },
+      {
+        "field_name": "loan_status",
+        "data_type": "VARCHAR(10)",
+        "comment": "贷款状态",
+        "sample_values": [
+          "正常",
+          "逾期",
+          "结清",
+          "核销"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0005,
+        "unique_ratio": 0.1876,
+        "true_tech_label": "STRING",
+        "true_sem_label": "合同状态"
+      }
+    ]
+  }
+}

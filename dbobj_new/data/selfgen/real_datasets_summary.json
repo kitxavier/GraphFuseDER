@@ -1,0 +1,29 @@
+{
+  "total_datasets": 2,
+  "total_fields": 136,
+  "total_tables": 18,
+  "details": {
+    "chinook": 64,
+    "northwind": 72
+  },
+  "tables": {
+    "chinook/albums": 3,
+    "chinook/artists": 2,
+    "chinook/customers": 13,
+    "chinook/employees": 15,
+    "chinook/genres": 2,
+    "chinook/invoice_items": 5,
+    "chinook/invoices": 9,
+    "chinook/media_types": 2,
+    "chinook/playlist_track": 2,
+    "chinook/playlists": 2,
+    "chinook/tracks": 9,
+    "northwind/Employees": 18,
+    "northwind/Categories": 4,
+    "northwind/Customers": 11,
+    "northwind/Shippers": 3,
+    "northwind/Suppliers": 12,
+    "northwind/Orders": 14,
+    "northwind/Products": 10
+  }
+}

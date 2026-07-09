@@ -1,0 +1,15 @@
+scenario,table_name,field_name,data_type,comment,true_tech_label,true_sem_label
+medical,employee_info,position,VARCHAR(50),岗位名称,STRING,岗位名称
+finance,customer_info,email,VARCHAR(100),邮箱地址,STRING,邮箱地址
+ecommerce,supplier_info,contact,VARCHAR(50),联系人,STRING,其他
+medical,prescription,doctor_id,VARCHAR(32),医生编号,STRING,员工编号
+finance,account_info,acct_type,VARCHAR(20),账户类型,STRING,其他
+medical,diagnosis_record,diagnosis_code,VARCHAR(20),诊断编码(ICD),STRING,产品编号
+finance,account_info,balance,"DECIMAL(18,2)",账户余额,FLOAT,订单金额
+finance,transaction_log,acct_id,VARCHAR(32),账户编号,STRING,客户编号
+finance,loan_info,start_date,DATE,贷款起始日,DATE,合同日期
+finance,loan_info,loan_status,VARCHAR(10),贷款状态,STRING,合同状态
+ecommerce,product_info,unit_price,"DECIMAL(10,2)",产品单价,FLOAT,产品单价
+finance,customer_info,phone,VARCHAR(20),联系电话,STRING,联系电话
+finance,account_info,currency,CHAR(3),币种,STRING,其他
+medical,employee_info,emp_id,VARCHAR(32),员工编号,STRING,员工编号

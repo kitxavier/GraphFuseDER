@@ -1,0 +1,14 @@
+scenario,table_name,field_name,data_type,comment,true_tech_label,true_sem_label
+finance,customer_info,cust_id,VARCHAR(32),客户编号,STRING,客户编号
+ecommerce,supplier_info,contact_phone,VARCHAR(20),联系电话,STRING,联系电话
+ecommerce,order_detail,subtotal,"DECIMAL(12,2)",小计金额,FLOAT,交易金额
+medical,employee_info,dept_name,VARCHAR(50),部门名称,STRING,部门名称
+medical,patient_info,patient_id,VARCHAR(32),患者编号,STRING,客户编号
+medical,employee_info,emp_email,VARCHAR(100),邮箱,STRING,邮箱地址
+ecommerce,supplier_info,supplier_name,VARCHAR(200),供应商名称,STRING,供应商名称
+finance,loan_info,loan_amount,"DECIMAL(18,2)",贷款金额,FLOAT,合同金额
+medical,prescription,pres_id,VARCHAR(32),处方编号,STRING,合同编号
+medical,patient_info,address_full,VARCHAR(500),家庭住址,STRING,客户地址
+finance,loan_info,end_date,DATE,贷款到期日,DATE,合同日期
+finance,loan_info,interest_rate,"DECIMAL(5,2)",贷款利率,FLOAT,其他
+medical,prescription,dosage,VARCHAR(50),用法用量,STRING,其他

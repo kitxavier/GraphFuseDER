@@ -1,0 +1,884 @@
+{
+  "albums": {
+    "row_count": 347,
+    "fields": [
+      {
+        "field_name": "AlbumId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": true,
+        "row_count": 347,
+        "sample_values": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "field_name": "Title",
+        "data_type": "NVARCHAR(160)",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 347,
+        "sample_values": [
+          "For Those About To Rock We Salute You",
+          "Balls to the Wall",
+          "Restless and Wild"
+        ]
+      },
+      {
+        "field_name": "ArtistId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 347,
+        "sample_values": [
+          "1",
+          "2",
+          "2"
+        ]
+      }
+    ]
+  },
+  "artists": {
+    "row_count": 275,
+    "fields": [
+      {
+        "field_name": "ArtistId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": true,
+        "row_count": 275,
+        "sample_values": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "field_name": "Name",
+        "data_type": "NVARCHAR(120)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 275,
+        "sample_values": [
+          "AC/DC",
+          "Accept",
+          "Aerosmith"
+        ]
+      }
+    ]
+  },
+  "customers": {
+    "row_count": 59,
+    "fields": [
+      {
+        "field_name": "CustomerId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": true,
+        "row_count": 59,
+        "sample_values": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "field_name": "FirstName",
+        "data_type": "NVARCHAR(40)",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 59,
+        "sample_values": [
+          "Luís",
+          "Leonie",
+          "François"
+        ]
+      },
+      {
+        "field_name": "LastName",
+        "data_type": "NVARCHAR(20)",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 59,
+        "sample_values": [
+          "Gonçalves",
+          "Köhler",
+          "Tremblay"
+        ]
+      },
+      {
+        "field_name": "Company",
+        "data_type": "NVARCHAR(80)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 59,
+        "sample_values": [
+          "Embraer - Empresa Brasileira de Aeronáutica S.A."
+        ]
+      },
+      {
+        "field_name": "Address",
+        "data_type": "NVARCHAR(70)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 59,
+        "sample_values": [
+          "Av. Brigadeiro Faria Lima, 2170",
+          "Theodor-Heuss-Straße 34",
+          "1498 rue Bélanger"
+        ]
+      },
+      {
+        "field_name": "City",
+        "data_type": "NVARCHAR(40)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 59,
+        "sample_values": [
+          "São José dos Campos",
+          "Stuttgart",
+          "Montréal"
+        ]
+      },
+      {
+        "field_name": "State",
+        "data_type": "NVARCHAR(40)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 59,
+        "sample_values": [
+          "SP",
+          "QC"
+        ]
+      },
+      {
+        "field_name": "Country",
+        "data_type": "NVARCHAR(40)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 59,
+        "sample_values": [
+          "Brazil",
+          "Germany",
+          "Canada"
+        ]
+      },
+      {
+        "field_name": "PostalCode",
+        "data_type": "NVARCHAR(10)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 59,
+        "sample_values": [
+          "12227-000",
+          "70174",
+          "H2G 1A7"
+        ]
+      },
+      {
+        "field_name": "Phone",
+        "data_type": "NVARCHAR(24)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 59,
+        "sample_values": [
+          "+55 (12) 3923-5555",
+          "+49 0711 2842222",
+          "+1 (514) 721-4711"
+        ]
+      },
+      {
+        "field_name": "Fax",
+        "data_type": "NVARCHAR(24)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 59,
+        "sample_values": [
+          "+55 (12) 3923-5566"
+        ]
+      },
+      {
+        "field_name": "Email",
+        "data_type": "NVARCHAR(60)",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 59,
+        "sample_values": [
+          "luisg@embraer.com.br",
+          "leonekohler@surfeu.de",
+          "ftremblay@gmail.com"
+        ]
+      },
+      {
+        "field_name": "SupportRepId",
+        "data_type": "INTEGER",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 59,
+        "sample_values": [
+          "3",
+          "5",
+          "3"
+        ]
+      }
+    ]
+  },
+  "employees": {
+    "row_count": 8,
+    "fields": [
+      {
+        "field_name": "EmployeeId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": true,
+        "row_count": 8,
+        "sample_values": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "field_name": "LastName",
+        "data_type": "NVARCHAR(20)",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 8,
+        "sample_values": [
+          "Adams",
+          "Edwards",
+          "Peacock"
+        ]
+      },
+      {
+        "field_name": "FirstName",
+        "data_type": "NVARCHAR(20)",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 8,
+        "sample_values": [
+          "Andrew",
+          "Nancy",
+          "Jane"
+        ]
+      },
+      {
+        "field_name": "Title",
+        "data_type": "NVARCHAR(30)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 8,
+        "sample_values": [
+          "General Manager",
+          "Sales Manager",
+          "Sales Support Agent"
+        ]
+      },
+      {
+        "field_name": "ReportsTo",
+        "data_type": "INTEGER",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 8,
+        "sample_values": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "field_name": "BirthDate",
+        "data_type": "DATETIME",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 8,
+        "sample_values": [
+          "1962-02-18 00:00:00",
+          "1958-12-08 00:00:00",
+          "1973-08-29 00:00:00"
+        ]
+      },
+      {
+        "field_name": "HireDate",
+        "data_type": "DATETIME",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 8,
+        "sample_values": [
+          "2002-08-14 00:00:00",
+          "2002-05-01 00:00:00",
+          "2002-04-01 00:00:00"
+        ]
+      },
+      {
+        "field_name": "Address",
+        "data_type": "NVARCHAR(70)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 8,
+        "sample_values": [
+          "11120 Jasper Ave NW",
+          "825 8 Ave SW",
+          "1111 6 Ave SW"
+        ]
+      },
+      {
+        "field_name": "City",
+        "data_type": "NVARCHAR(40)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 8,
+        "sample_values": [
+          "Edmonton",
+          "Calgary",
+          "Calgary"
+        ]
+      },
+      {
+        "field_name": "State",
+        "data_type": "NVARCHAR(40)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 8,
+        "sample_values": [
+          "AB",
+          "AB",
+          "AB"
+        ]
+      },
+      {
+        "field_name": "Country",
+        "data_type": "NVARCHAR(40)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 8,
+        "sample_values": [
+          "Canada",
+          "Canada",
+          "Canada"
+        ]
+      },
+      {
+        "field_name": "PostalCode",
+        "data_type": "NVARCHAR(10)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 8,
+        "sample_values": [
+          "T5K 2N1",
+          "T2P 2T3",
+          "T2P 5M5"
+        ]
+      },
+      {
+        "field_name": "Phone",
+        "data_type": "NVARCHAR(24)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 8,
+        "sample_values": [
+          "+1 (780) 428-9482",
+          "+1 (403) 262-3443",
+          "+1 (403) 262-3443"
+        ]
+      },
+      {
+        "field_name": "Fax",
+        "data_type": "NVARCHAR(24)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 8,
+        "sample_values": [
+          "+1 (780) 428-3457",
+          "+1 (403) 262-3322",
+          "+1 (403) 262-6712"
+        ]
+      },
+      {
+        "field_name": "Email",
+        "data_type": "NVARCHAR(60)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 8,
+        "sample_values": [
+          "andrew@chinookcorp.com",
+          "nancy@chinookcorp.com",
+          "jane@chinookcorp.com"
+        ]
+      }
+    ]
+  },
+  "genres": {
+    "row_count": 25,
+    "fields": [
+      {
+        "field_name": "GenreId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": true,
+        "row_count": 25,
+        "sample_values": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "field_name": "Name",
+        "data_type": "NVARCHAR(120)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 25,
+        "sample_values": [
+          "Rock",
+          "Jazz",
+          "Metal"
+        ]
+      }
+    ]
+  },
+  "invoice_items": {
+    "row_count": 2240,
+    "fields": [
+      {
+        "field_name": "InvoiceLineId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": true,
+        "row_count": 2240,
+        "sample_values": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "field_name": "InvoiceId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 2240,
+        "sample_values": [
+          "1",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "field_name": "TrackId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 2240,
+        "sample_values": [
+          "2",
+          "4",
+          "6"
+        ]
+      },
+      {
+        "field_name": "UnitPrice",
+        "data_type": "NUMERIC(10,2)",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 2240,
+        "sample_values": [
+          "0.99",
+          "0.99",
+          "0.99"
+        ]
+      },
+      {
+        "field_name": "Quantity",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 2240,
+        "sample_values": [
+          "1",
+          "1",
+          "1"
+        ]
+      }
+    ]
+  },
+  "invoices": {
+    "row_count": 412,
+    "fields": [
+      {
+        "field_name": "InvoiceId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": true,
+        "row_count": 412,
+        "sample_values": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "field_name": "CustomerId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 412,
+        "sample_values": [
+          "2",
+          "4",
+          "8"
+        ]
+      },
+      {
+        "field_name": "InvoiceDate",
+        "data_type": "DATETIME",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 412,
+        "sample_values": [
+          "2009-01-01 00:00:00",
+          "2009-01-02 00:00:00",
+          "2009-01-03 00:00:00"
+        ]
+      },
+      {
+        "field_name": "BillingAddress",
+        "data_type": "NVARCHAR(70)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 412,
+        "sample_values": [
+          "Theodor-Heuss-Straße 34",
+          "Ullevålsveien 14",
+          "Grétrystraat 63"
+        ]
+      },
+      {
+        "field_name": "BillingCity",
+        "data_type": "NVARCHAR(40)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 412,
+        "sample_values": [
+          "Stuttgart",
+          "Oslo",
+          "Brussels"
+        ]
+      },
+      {
+        "field_name": "BillingState",
+        "data_type": "NVARCHAR(40)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 412,
+        "sample_values": []
+      },
+      {
+        "field_name": "BillingCountry",
+        "data_type": "NVARCHAR(40)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 412,
+        "sample_values": [
+          "Germany",
+          "Norway",
+          "Belgium"
+        ]
+      },
+      {
+        "field_name": "BillingPostalCode",
+        "data_type": "NVARCHAR(10)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 412,
+        "sample_values": [
+          "70174",
+          "0171",
+          "1000"
+        ]
+      },
+      {
+        "field_name": "Total",
+        "data_type": "NUMERIC(10,2)",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 412,
+        "sample_values": [
+          "1.98",
+          "3.96",
+          "5.94"
+        ]
+      }
+    ]
+  },
+  "media_types": {
+    "row_count": 5,
+    "fields": [
+      {
+        "field_name": "MediaTypeId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": true,
+        "row_count": 5,
+        "sample_values": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "field_name": "Name",
+        "data_type": "NVARCHAR(120)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 5,
+        "sample_values": [
+          "MPEG audio file",
+          "Protected AAC audio file",
+          "Protected MPEG-4 video file"
+        ]
+      }
+    ]
+  },
+  "playlist_track": {
+    "row_count": 8715,
+    "fields": [
+      {
+        "field_name": "PlaylistId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": true,
+        "row_count": 8715,
+        "sample_values": [
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "field_name": "TrackId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": true,
+        "row_count": 8715,
+        "sample_values": [
+          "3402",
+          "3389",
+          "3390"
+        ]
+      }
+    ]
+  },
+  "playlists": {
+    "row_count": 18,
+    "fields": [
+      {
+        "field_name": "PlaylistId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": true,
+        "row_count": 18,
+        "sample_values": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "field_name": "Name",
+        "data_type": "NVARCHAR(120)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 18,
+        "sample_values": [
+          "Music",
+          "Movies",
+          "TV Shows"
+        ]
+      }
+    ]
+  },
+  "sqlite_sequence": {
+    "row_count": 10,
+    "fields": [
+      {
+        "field_name": "name",
+        "data_type": "",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 10,
+        "sample_values": [
+          "genres",
+          "media_types",
+          "artists"
+        ]
+      },
+      {
+        "field_name": "seq",
+        "data_type": "",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 10,
+        "sample_values": [
+          "25",
+          "5",
+          "275"
+        ]
+      }
+    ]
+  },
+  "sqlite_stat1": {
+    "row_count": 15,
+    "fields": [
+      {
+        "field_name": "tbl",
+        "data_type": "",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 15,
+        "sample_values": [
+          "tracks",
+          "tracks",
+          "tracks"
+        ]
+      },
+      {
+        "field_name": "idx",
+        "data_type": "",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 15,
+        "sample_values": [
+          "IFK_TrackMediaTypeId",
+          "IFK_TrackGenreId",
+          "IFK_TrackAlbumId"
+        ]
+      },
+      {
+        "field_name": "stat",
+        "data_type": "",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 15,
+        "sample_values": [
+          "3503 701",
+          "3503 141",
+          "3503 11"
+        ]
+      }
+    ]
+  },
+  "tracks": {
+    "row_count": 3503,
+    "fields": [
+      {
+        "field_name": "TrackId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": true,
+        "row_count": 3503,
+        "sample_values": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "field_name": "Name",
+        "data_type": "NVARCHAR(200)",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 3503,
+        "sample_values": [
+          "For Those About To Rock (We Salute You)",
+          "Balls to the Wall",
+          "Fast As a Shark"
+        ]
+      },
+      {
+        "field_name": "AlbumId",
+        "data_type": "INTEGER",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 3503,
+        "sample_values": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "field_name": "MediaTypeId",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 3503,
+        "sample_values": [
+          "1",
+          "2",
+          "2"
+        ]
+      },
+      {
+        "field_name": "GenreId",
+        "data_type": "INTEGER",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 3503,
+        "sample_values": [
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "field_name": "Composer",
+        "data_type": "NVARCHAR(220)",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 3503,
+        "sample_values": [
+          "Angus Young, Malcolm Young, Brian Johnson",
+          "F. Baltes, S. Kaufman, U. Dirkscneider & W. Hoffma"
+        ]
+      },
+      {
+        "field_name": "Milliseconds",
+        "data_type": "INTEGER",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 3503,
+        "sample_values": [
+          "343719",
+          "342562",
+          "230619"
+        ]
+      },
+      {
+        "field_name": "Bytes",
+        "data_type": "INTEGER",
+        "nullable": true,
+        "is_primary_key": false,
+        "row_count": 3503,
+        "sample_values": [
+          "11170334",
+          "5510424",
+          "3990994"
+        ]
+      },
+      {
+        "field_name": "UnitPrice",
+        "data_type": "NUMERIC(10,2)",
+        "nullable": false,
+        "is_primary_key": false,
+        "row_count": 3503,
+        "sample_values": [
+          "0.99",
+          "0.99",
+          "0.99"
+        ]
+      }
+    ]
+  }
+}

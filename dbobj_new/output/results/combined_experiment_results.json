@@ -1,0 +1,23 @@
+{
+  "dataset": "Chinook + Northwind + bd_new",
+  "total_fields": 1402,
+  "total_tables": 111,
+  "sources": [
+    "chinook",
+    "bd_new",
+    "northwind"
+  ],
+  "tech_classes": 6,
+  "sem_classes": 26,
+  "other_fields": 681,
+  "train_size": 981,
+  "val_size": 210,
+  "test_size": 211,
+  "rule_based": {
+    "tech_acc": 0.8909952606635071,
+    "sem_acc": 0.6303317535545023,
+    "overall_acc": 0.7606635071090047,
+    "latency_ms": 0.05189841392480932,
+    "reward": 1.3691891229548159
+  }
+}

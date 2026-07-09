@@ -1,0 +1,22 @@
+# Core dependencies
+torch>=1.12.0
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+scipy>=1.7.0
+
+# Deep learning
+transformers>=4.20.0
+tokenizers>=0.12.0
+
+# Graph neural network (lightweight GCN implemented from scratch)
+# No external GNN library needed - we implement our own GCN layers
+
+# Experiment tracking & visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+tabulate>=0.8.0
+
+# Utilities
+tqdm>=4.62.0
+pyyaml>=5.4.0

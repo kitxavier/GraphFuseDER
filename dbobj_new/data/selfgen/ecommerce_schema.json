@@ -1,0 +1,411 @@
+{
+  "product_info": {
+    "fields": [
+      {
+        "field_name": "prod_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "产品编号",
+        "sample_values": [
+          "P10001",
+          "P10002",
+          "P10003"
+        ],
+        "is_primary_key": true,
+        "is_foreign_key": false,
+        "null_ratio": 0.0098,
+        "unique_ratio": 0.238,
+        "true_tech_label": "STRING",
+        "true_sem_label": "产品编号"
+      },
+      {
+        "field_name": "prod_name",
+        "data_type": "VARCHAR(200)",
+        "comment": "产品名称",
+        "sample_values": [
+          "智能手机",
+          "笔记本电脑",
+          "蓝牙耳机"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.001,
+        "unique_ratio": 0.1917,
+        "true_tech_label": "STRING",
+        "true_sem_label": "产品名称"
+      },
+      {
+        "field_name": "category",
+        "data_type": "VARCHAR(50)",
+        "comment": "产品分类",
+        "sample_values": [
+          "电子产品",
+          "电子产品",
+          "配件"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0012,
+        "unique_ratio": 0.3123,
+        "true_tech_label": "STRING",
+        "true_sem_label": "产品分类"
+      },
+      {
+        "field_name": "unit_price",
+        "data_type": "DECIMAL(10,2)",
+        "comment": "产品单价",
+        "sample_values": [
+          "4999.00",
+          "8999.00",
+          "299.00"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0035,
+        "unique_ratio": 0.3724,
+        "true_tech_label": "FLOAT",
+        "true_sem_label": "产品单价"
+      },
+      {
+        "field_name": "stock_qty",
+        "data_type": "INT",
+        "comment": "库存数量",
+        "sample_values": [
+          1000,
+          500,
+          3000
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0081,
+        "unique_ratio": 0.2998,
+        "true_tech_label": "INTEGER",
+        "true_sem_label": "库存数量"
+      },
+      {
+        "field_name": "supplier_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "供应商编号",
+        "sample_values": [
+          "S001",
+          "S002",
+          "S001"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.002,
+        "unique_ratio": 0.3042,
+        "true_tech_label": "STRING",
+        "true_sem_label": "供应商编号"
+      },
+      {
+        "field_name": "status",
+        "data_type": "VARCHAR(10)",
+        "comment": "商品状态",
+        "sample_values": [
+          "上架",
+          "下架",
+          "预售"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0045,
+        "unique_ratio": 0.1726,
+        "true_tech_label": "STRING",
+        "true_sem_label": "订单状态"
+      }
+    ]
+  },
+  "order_info": {
+    "fields": [
+      {
+        "field_name": "order_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "订单编号",
+        "sample_values": [
+          "O20230101001",
+          "O20230101002"
+        ],
+        "is_primary_key": true,
+        "is_foreign_key": false,
+        "null_ratio": 0.0085,
+        "unique_ratio": 0.2197,
+        "true_tech_label": "STRING",
+        "true_sem_label": "订单编号"
+      },
+      {
+        "field_name": "cust_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "客户编号",
+        "sample_values": [
+          "C001",
+          "C002"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0089,
+        "unique_ratio": 0.0594,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户编号"
+      },
+      {
+        "field_name": "order_date",
+        "data_type": "DATETIME",
+        "comment": "订单日期",
+        "sample_values": [
+          "2023-01-01 10:00:00",
+          "2023-01-02 14:30:00"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0077,
+        "unique_ratio": 0.1411,
+        "true_tech_label": "DATE",
+        "true_sem_label": "订单日期"
+      },
+      {
+        "field_name": "total_amount",
+        "data_type": "DECIMAL(12,2)",
+        "comment": "订单总金额",
+        "sample_values": [
+          "5998.00",
+          "8999.00"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0068,
+        "unique_ratio": 0.2015,
+        "true_tech_label": "FLOAT",
+        "true_sem_label": "订单金额"
+      },
+      {
+        "field_name": "order_status",
+        "data_type": "VARCHAR(10)",
+        "comment": "订单状态",
+        "sample_values": [
+          "已支付",
+          "已发货",
+          "已完成",
+          "已取消"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.002,
+        "unique_ratio": 0.3796,
+        "true_tech_label": "STRING",
+        "true_sem_label": "订单状态"
+      },
+      {
+        "field_name": "shipping_addr",
+        "data_type": "VARCHAR(500)",
+        "comment": "收货地址",
+        "sample_values": [
+          "北京市海淀区...",
+          "上海市徐汇区..."
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0048,
+        "unique_ratio": 0.2221,
+        "true_tech_label": "STRING",
+        "true_sem_label": "客户地址"
+      },
+      {
+        "field_name": "shipping_phone",
+        "data_type": "VARCHAR(20)",
+        "comment": "联系电话",
+        "sample_values": [
+          "13800138000",
+          "13912345678"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0081,
+        "unique_ratio": 0.4572,
+        "true_tech_label": "STRING",
+        "true_sem_label": "联系电话"
+      }
+    ]
+  },
+  "order_detail": {
+    "fields": [
+      {
+        "field_name": "detail_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "明细编号",
+        "sample_values": [
+          "D001",
+          "D002",
+          "D003"
+        ],
+        "is_primary_key": true,
+        "is_foreign_key": false,
+        "null_ratio": 0.0028,
+        "unique_ratio": 0.2666,
+        "true_tech_label": "STRING",
+        "true_sem_label": "订单编号"
+      },
+      {
+        "field_name": "order_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "订单编号",
+        "sample_values": [
+          "O20230101001",
+          "O20230101002"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0098,
+        "unique_ratio": 0.0468,
+        "true_tech_label": "STRING",
+        "true_sem_label": "订单编号"
+      },
+      {
+        "field_name": "prod_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "产品编号",
+        "sample_values": [
+          "P10001",
+          "P10002",
+          "P10003"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0029,
+        "unique_ratio": 0.0272,
+        "true_tech_label": "STRING",
+        "true_sem_label": "产品编号"
+      },
+      {
+        "field_name": "quantity",
+        "data_type": "INT",
+        "comment": "数量",
+        "sample_values": [
+          1,
+          2,
+          1
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.004,
+        "unique_ratio": 0.3296,
+        "true_tech_label": "INTEGER",
+        "true_sem_label": "库存数量"
+      },
+      {
+        "field_name": "unit_price",
+        "data_type": "DECIMAL(10,2)",
+        "comment": "单价",
+        "sample_values": [
+          "4999.00",
+          "8999.00",
+          "299.00"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0034,
+        "unique_ratio": 0.0552,
+        "true_tech_label": "FLOAT",
+        "true_sem_label": "产品单价"
+      },
+      {
+        "field_name": "subtotal",
+        "data_type": "DECIMAL(12,2)",
+        "comment": "小计金额",
+        "sample_values": [
+          "4999.00",
+          "17998.00",
+          "299.00"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0027,
+        "unique_ratio": 0.4656,
+        "true_tech_label": "FLOAT",
+        "true_sem_label": "交易金额"
+      }
+    ]
+  },
+  "supplier_info": {
+    "fields": [
+      {
+        "field_name": "supplier_id",
+        "data_type": "VARCHAR(32)",
+        "comment": "供应商编号",
+        "sample_values": [
+          "S001",
+          "S002",
+          "S003"
+        ],
+        "is_primary_key": true,
+        "is_foreign_key": false,
+        "null_ratio": 0.0091,
+        "unique_ratio": 0.2587,
+        "true_tech_label": "STRING",
+        "true_sem_label": "供应商编号"
+      },
+      {
+        "field_name": "supplier_name",
+        "data_type": "VARCHAR(200)",
+        "comment": "供应商名称",
+        "sample_values": [
+          "华为技术有限公司",
+          "联想集团",
+          "小米科技"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0027,
+        "unique_ratio": 0.4099,
+        "true_tech_label": "STRING",
+        "true_sem_label": "供应商名称"
+      },
+      {
+        "field_name": "contact",
+        "data_type": "VARCHAR(50)",
+        "comment": "联系人",
+        "sample_values": [
+          "赵六",
+          "钱七",
+          "孙八"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.005,
+        "unique_ratio": 0.3768,
+        "true_tech_label": "STRING",
+        "true_sem_label": "其他"
+      },
+      {
+        "field_name": "contact_phone",
+        "data_type": "VARCHAR(20)",
+        "comment": "联系电话",
+        "sample_values": [
+          "0755-88888888",
+          "010-66666666"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0018,
+        "unique_ratio": 0.2179,
+        "true_tech_label": "STRING",
+        "true_sem_label": "联系电话"
+      },
+      {
+        "field_name": "cooperation_date",
+        "data_type": "DATE",
+        "comment": "合作起始日期",
+        "sample_values": [
+          "2020-01-01",
+          "2021-06-01",
+          "2022-03-15"
+        ],
+        "is_primary_key": false,
+        "is_foreign_key": false,
+        "null_ratio": 0.0017,
+        "unique_ratio": 0.203,
+        "true_tech_label": "DATE",
+        "true_sem_label": "订单日期"
+      }
+    ]
+  }
+}
